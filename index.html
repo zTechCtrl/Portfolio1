@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Carter — Full-Stack Developer & UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Alex Carter — Full-Stack Developer and UI/UX Designer crafting elegant, performant digital products." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand-mark">AC</span>
+        <span class="brand-text">alex<span class="accent">.</span>dev</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <!-- links injected by JS -->
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark/light mode" aria-pressed="true">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire Me</a>
+        <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <div class="drawer-header">
+      <span class="brand"><span class="brand-mark">AC</span><span class="brand-text">alex<span class="accent">.</span>dev</span></span>
+      <button id="drawer-close" class="icon-btn" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="drawer-links" id="drawer-links" aria-label="Mobile"></nav>
+    <a href="#contact" class="btn btn-primary drawer-cta">Hire Me</a>
+  </aside>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="availability-pill">
+            <span class="pulse-dot"></span> <span id="availability-text"></span>
+          </span>
+          <h1 class="hero-title">Hi, I'm <span class="accent">Alex Carter</span></h1>
+          <p class="hero-roles"><span id="typing-text"></span><span class="caret"></span></p>
+          <p class="hero-summary" id="hero-summary"></p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <button class="btn btn-ghost" id="cv-btn">Download CV / Resume</button>
+          </div>
+          <div class="hero-socials" id="hero-socials"></div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-inner">
+              <div class="profile-avatar">AC</div>
+              <div class="profile-name">Alex Carter</div>
+              <div class="profile-role">Full-Stack Developer</div>
+            </div>
+            <div class="frame-glow"></div>
+          </div>
+          <div class="float-badge fb-1">⚛ React</div>
+          <div class="float-badge fb-2">⌘ TypeScript</div>
+          <div class="float-badge fb-3">◈ Node.js</div>
+          <div class="float-badge fb-4">✦ Figma</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about section">↓</a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">The story behind the craft</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <div id="about-bio"></div>
+            <div class="about-details" id="about-details"></div>
+          </div>
+          <div class="about-metrics" id="about-metrics"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Skills & Stack</span>
+          <h2 class="section-title">Tools I use to build great products</h2>
+        </div>
+        <div class="filter-tabs reveal" id="skills-filters" role="tablist"></div>
+        <div class="skills-grid" id="skills-grid"></div>
+
+        <div class="soft-skills reveal">
+          <h3 class="subsection-title">Soft Skills & Leadership</h3>
+          <div class="soft-grid" id="soft-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Selected projects & case studies</h2>
+        </div>
+        <div class="projects-toolbar reveal">
+          <div class="filter-tabs" id="project-filters" role="tablist"></div>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="search" id="project-search" placeholder="Search projects…" aria-label="Search projects" />
+          </div>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+        <p class="no-results" id="no-results" hidden>No projects match your search.</p>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Career Journey</span>
+          <h2 class="section-title">Experience, education & certifications</h2>
+        </div>
+        <div class="timeline-tabs reveal" id="timeline-tabs" role="tablist">
+          <button class="ttab active" data-tab="work" role="tab" aria-selected="true">Work Experience</button>
+          <button class="ttab" data-tab="education" role="tab" aria-selected="false">Education</button>
+          <button class="ttab" data-tab="certs" role="tab" aria-selected="false">Certifications & Leadership</button>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">What I Do</span>
+          <h2 class="section-title">Services I offer</h2>
+          <p class="section-sub">From first prototype to production launch — pick a service or let's talk about your project.</p>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Kind Words</span>
+          <h2 class="section-title">What clients & colleagues say</h2>
+        </div>
+        <div class="carousel reveal" id="carousel">
+          <button class="carousel-btn prev" id="car-prev" aria-label="Previous testimonial">‹</button>
+          <div class="carousel-track" id="carousel-track"></div>
+          <button class="carousel-btn next" id="car-next" aria-label="Next testimonial">›</button>
+        </div>
+        <div class="carousel-dots" id="carousel-dots"></div>
+      </div>
+    </section>
+
+    <!-- ============ BLOG ============ -->
+    <section id="blog" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Insights</span>
+          <h2 class="section-title">Technical writing & thoughts</h2>
+        </div>
+        <div class="blog-grid" id="blog-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's build something great</h2>
+          <p class="section-sub">Have a project in mind? Fill out the form and I'll get back to you within 24 hours.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card" id="contact-cards"></div>
+            <div class="response-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span id="response-note"></span>
+            </div>
+          </div>
+          <form class="contact-form glass reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Full Name *</label>
+                <input type="text" id="f-name" name="name" required minlength="2" autocomplete="name" />
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="f-email">Email Address *</label>
+                <input type="email" id="f-email" name="email" required autocomplete="email" />
+                <span class="error-msg"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-service">Service / Subject *</label>
+                <select id="f-service" name="service" required>
+                  <option value="">Select a service…</option>
+                </select>
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="f-budget">Budget / Timeline</label>
+                <select id="f-budget" name="budget">
+                  <option value="">Select…</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-message">Message *</label>
+              <textarea id="f-message" name="message" rows="5" required minlength="10"></textarea>
+              <span class="error-msg"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+              <span class="btn-label">Send Message</span>
+              <span class="btn-spinner" hidden></span>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand"><span class="brand-mark">AC</span><span class="brand-text">alex<span class="accent">.</span>dev</span></span>
+        <p class="footer-tagline" id="footer-tagline"></p>
+        <div class="availability-badge"><span class="pulse-dot"></span> <span id="footer-availability"></span></div>
+      </div>
+      <nav class="footer-links" id="footer-links" aria-label="Footer"></nav>
+      <div class="footer-socials" id="footer-socials"></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> <span id="footer-name"></span>. All rights reserved. Built with vanilla JS.</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODALS ============ -->
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal glass" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close dialog">✕</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
