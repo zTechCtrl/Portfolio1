@@ -4,80 +4,40 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>zTech ⚡(3.0) — Creative Design, Video, Web & IT Solutions</title>
-  <meta name="description" content="zTech ⚡(3.0) — Creative design, video production, web development, and IT solutions in Nairobi, Kenya. Professional services for businesses." />
+  <meta name="description" content="zTech ⚡(3.0) — Creative design, video production, web development, and IT solutions in Nairobi, Kenya." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⚡</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=10" />
+  <link rel="stylesheet" href="css/style.css?v=11" />
 </head>
-<body>
-
-  <!-- Scroll progress bar -->
+<body data-page="home">
   <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
-
-  <!-- ============ NAVBAR ============ -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#home" class="brand" aria-label="Home">
-        <img src="assets/logo.png" alt="zTech Logo" class="brand-logo" />
-        <span class="brand-text">ztech<span class="accent">⚡</span>(3.0)</span>
-      </a>
-
-      <nav class="nav-links" id="nav-links" aria-label="Primary">
-        <!-- links injected by JS -->
-      </nav>
-
-      <div class="nav-actions">
-        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark/light mode" aria-pressed="true">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Work With Us</a>
-        <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile drawer -->
+  <header class="navbar" id="navbar"><div id="site-header"></div></header>
   <div class="drawer-overlay" id="drawer-overlay" hidden></div>
-  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
-    <div class="drawer-header">
-      <img src="assets/logo.png" alt="zTech Logo" class="brand-logo" />
-      <span class="brand-text">ztech<span class="accent">.</span>dev</span>
-      <button id="drawer-close" class="icon-btn" aria-label="Close menu">✕</button>
-    </div>
-    <nav class="drawer-links" id="drawer-links" aria-label="Mobile"></nav>
-    <a href="#contact" class="btn btn-primary drawer-cta">Work With Us</a>
-  </aside>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation"></aside>
 
   <main id="main">
-
-    <!-- ============ HERO ============ -->
-    <section id="home" class="hero section">
+    <!-- HERO -->
+    <section class="hero section">
       <div class="container hero-grid">
         <div class="hero-text reveal">
-          <span class="availability-pill">
-            <span class="pulse-dot"></span> <span id="availability-text"></span>
-          </span>
-          <h1 class="hero-title"><span class="accent" id="hero-name"></span></h1>
-          <p class="hero-roles"><span id="typing-text"></span><span class="caret"></span></p>
+          <span class="availability-pill"><span class="pulse-dot"></span> <span id="availability-text"></span></span>
+          <h1 class="hero-title">We build digital products <span class="accent">businesses trust</span></h1>
+          <p class="hero-roles" id="typing-sub"></p>
           <p class="hero-summary" id="hero-summary"></p>
           <div class="hero-ctas">
-            <a href="#projects" class="btn btn-primary">View Our Work</a>
-            <button class="btn btn-ghost" id="cv-btn">Download Company Profile</button>
+            <a href="services.html" class="btn btn-primary">Explore Our Services</a>
+            <a href="projects.html" class="btn btn-ghost">View Our Work</a>
           </div>
           <div class="hero-socials" id="hero-socials"></div>
         </div>
-
         <div class="hero-visual reveal">
           <div class="profile-frame">
             <div class="profile-inner">
               <img src="assets/logo.png" alt="zTech Logo" class="profile-logo" />
               <div class="profile-name">zTech ⚡(3.0)</div>
-              <div class="profile-role">Digital Solutions Team</div>
+              <div class="profile-role">Creative Technology Company</div>
             </div>
             <div class="frame-glow"></div>
           </div>
@@ -87,209 +47,72 @@
           <div class="float-badge fb-4">🛡️ IT Support</div>
         </div>
       </div>
-      <a href="#about" class="scroll-hint" aria-label="Scroll to about section">↓</a>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">About Us</span>
-          <h2 class="section-title">Our story & mission</h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-bio reveal">
-            <div id="about-bio"></div>
-            <div class="about-details" id="about-details"></div>
-          </div>
-          <div class="about-metrics" id="about-metrics"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SKILLS ============ -->
-    <section id="skills" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Skills & Stack</span>
-          <h2 class="section-title">Technologies we use</h2>
-        </div>
-        <div class="filter-tabs reveal" id="skills-filters" role="tablist"></div>
-        <div class="skills-grid" id="skills-grid"></div>
-
-        <div class="soft-skills reveal">
-          <h3 class="subsection-title">Our Core Values</h3>
-          <div class="soft-grid" id="soft-grid"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section id="projects" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Portfolio</span>
-          <h2 class="section-title">Selected projects & case studies</h2>
-        </div>
-        <div class="projects-toolbar reveal">
-          <div class="filter-tabs" id="project-filters" role="tablist"></div>
-          <div class="search-box">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
-            <input type="search" id="project-search" placeholder="Search projects…" aria-label="Search projects" />
-          </div>
-        </div>
-        <div class="projects-grid" id="projects-grid"></div>
-        <p class="no-results" id="no-results" hidden>No projects match your search.</p>
-      </div>
-    </section>
-
-    <!-- ============ EXPERIENCE ============ -->
-    <section id="experience" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Career Journey</span>
-          <h2 class="section-title">Experience, education & certifications</h2>
-        </div>
-        <div class="timeline-tabs reveal" id="timeline-tabs" role="tablist">
-          <button class="ttab active" data-tab="work" role="tab" aria-selected="true">Work Experience</button>
-          <button class="ttab" data-tab="education" role="tab" aria-selected="false">Education</button>
-          <button class="ttab" data-tab="certs" role="tab" aria-selected="false">Certifications & Leadership</button>
-        </div>
-        <div class="timeline" id="timeline"></div>
-      </div>
-    </section>
-
-    <!-- ============ SERVICES ============ -->
-    <section id="services" class="section">
+    <!-- PILLARS -->
+    <section class="section">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">What We Do</span>
-          <h2 class="section-title">Services We Offer</h2>
-          <p class="section-sub">From first prototype to production launch — pick a service or let's talk about your project.</p>
+          <h2 class="section-title">Four pillars, one team</h2>
+          <p class="section-sub">Engineering rigor meets creative craft — every engagement draws on all four capabilities.</p>
         </div>
-        <div class="services-grid" id="services-grid"></div>
+        <div class="pillars-grid" id="pillars"></div>
       </div>
     </section>
 
-    <!-- ============ TESTIMONIALS ============ -->
-    <section id="testimonials" class="section">
+    <!-- FEATURED WORK -->
+    <section class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">Kind Words</span>
-          <h2 class="section-title">What clients & colleagues say</h2>
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Flagship projects</h2>
+          <p class="section-sub">A snapshot of recent engagements — <a href="projects.html" class="accent">view all projects →</a></p>
         </div>
-        <div class="carousel reveal" id="carousel">
-          <button class="carousel-btn prev" id="car-prev" aria-label="Previous testimonial">‹</button>
-          <div class="carousel-track" id="carousel-track"></div>
-          <button class="carousel-btn next" id="car-next" aria-label="Next testimonial">›</button>
-        </div>
-        <div class="carousel-dots" id="carousel-dots"></div>
+        <div class="projects-grid" id="featured-projects"></div>
       </div>
     </section>
 
-    <!-- ============ BLOG ============ -->
-    <section id="blog" class="section">
+    <!-- METRICS -->
+    <section class="section">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Insights</span>
-          <h2 class="section-title">Technical writing & thoughts</h2>
-        </div>
-        <div class="blog-grid" id="blog-grid"></div>
+        <div class="about-metrics" id="home-metrics" style="max-width:900px;margin:0 auto"></div>
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section">
+    <!-- TESTIMONIALS STRIP -->
+    <section class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">Get In Touch</span>
-          <h2 class="section-title">Let's build something great together</h2>
-          <p class="section-sub">Have a project in mind? Fill out the form and our team will get back to you within 24 hours.</p>
+          <span class="section-tag">Client Words</span>
+          <h2 class="section-title">Trusted by businesses across Kenya</h2>
         </div>
-        <div class="contact-grid">
-          <div class="contact-info reveal">
-            <div class="contact-card" id="contact-cards"></div>
-            <div class="response-note">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              <span id="response-note"></span>
-            </div>
-          </div>
-          <form class="contact-form glass reveal" id="contact-form" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="f-name">Full Name *</label>
-                <input type="text" id="f-name" name="name" required minlength="2" autocomplete="name" />
-                <span class="error-msg"></span>
-              </div>
-              <div class="form-group">
-                <label for="f-email">Email Address *</label>
-                <input type="email" id="f-email" name="email" required autocomplete="email" />
-                <span class="error-msg"></span>
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="f-service">Service / Subject *</label>
-                <select id="f-service" name="service" required>
-                  <option value="">Select a service…</option>
-                </select>
-                <span class="error-msg"></span>
-              </div>
-              <div class="form-group">
-                <label for="f-budget">Budget / Timeline</label>
-                <select id="f-budget" name="budget">
-                  <option value="">Select…</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="f-message">Message *</label>
-              <textarea id="f-message" name="message" rows="5" required minlength="10"></textarea>
-              <span class="error-msg"></span>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
-              <span class="btn-label">Send Message</span>
-              <span class="btn-spinner" hidden></span>
-            </button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </form>
+        <div class="quote-grid" id="home-testimonials"></div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band glass reveal">
+          <h2>Have a project in mind?</h2>
+          <p>Tell us what you're building — we'll reply within 24 hours with a clear scope and quote.</p>
+          <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/logo.png" alt="zTech Logo" class="brand-logo" />
-        <span class="brand-text">ztech<span class="accent">.</span>dev</span>
-        <p class="footer-tagline" id="footer-tagline"></p>
-        <div class="availability-badge"><span class="pulse-dot"></span> <span id="footer-availability"></span></div>
-      </div>
-      <nav class="footer-links" id="footer-links" aria-label="Footer"></nav>
-      <div class="footer-socials" id="footer-socials"></div>
-    </div>
-    <div class="footer-bottom">
-      <p>© <span id="year"></span> <span id="footer-name"></span>. All rights reserved. Built with vanilla JS.</p>
-    </div>
-  </footer>
-
-  <!-- ============ MODALS ============ -->
+  <footer class="footer"><div id="site-footer"></div></footer>
   <div class="modal-overlay" id="modal-overlay" hidden>
-    <div class="modal glass" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <button class="modal-close" id="modal-close" aria-label="Close dialog">✕</button>
       <div class="modal-body" id="modal-body"></div>
     </div>
   </div>
-
-  <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <!-- Back to top -->
   <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
-
-  <script src="js/config.js?v=11"></script>
-  <script src="js/app.js?v=11"></script>
+  <script src="js/config.js?v=1"></script>
+  <script src="js/app.js?v=1"></script>
 </body>
 </html>

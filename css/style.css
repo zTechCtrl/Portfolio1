@@ -726,3 +726,71 @@ html.light .icon-moon { display: none; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ============================================================
+   MULTI-PAGE additions
+   ============================================================ */
+.page-hero { padding: calc(var(--nav-h) + clamp(2.5rem, 6vw, 4.5rem)) 0 clamp(2rem, 5vw, 3.5rem); }
+.page-title { font-size: clamp(2rem, 4.5vw, 3rem); margin-top: 0.75rem; }
+.page-hero .section-sub { margin-top: 0.75rem; max-width: 46rem; }
+
+/* Pillars (home) */
+.pillars-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.4rem; }
+.pillar-card {
+  display: block; padding: 1.8rem; border-radius: var(--radius);
+  background: var(--card-bg); border: 1px solid var(--glass-border);
+  transition: all var(--transition); color: inherit;
+}
+.pillar-card:hover { transform: translateY(-5px); border-color: var(--accent); box-shadow: var(--shadow); }
+.pillar-card h3 { font-size: 1.05rem; margin: 1rem 0 0.5rem; }
+.pillar-card p { font-size: 0.9rem; color: var(--text-dim); margin-bottom: 1rem; }
+
+/* CTA band */
+.cta-band { text-align: center; padding: clamp(2.5rem, 6vw, 4rem); border-radius: 20px; }
+.cta-band h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 0.6rem; }
+.cta-band p { color: var(--text-dim); margin-bottom: 1.6rem; }
+
+/* Quote grid (home testimonials) */
+.quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.4rem; }
+
+/* Process steps (services) */
+.process-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; }
+.process-step {
+  padding: 1.6rem; border-radius: var(--radius); position: relative;
+  background: var(--card-bg); border: 1px solid var(--glass-border);
+  border-top: 3px solid var(--accent);
+}
+.process-num { font-family: var(--font-mono); font-size: 1.6rem; font-weight: 800; color: var(--accent); }
+.process-step h4 { margin: 0.6rem 0 0.4rem; font-size: 1rem; }
+.process-step p { font-size: 0.88rem; color: var(--text-dim); }
+
+/* Service extras */
+.service-desc { min-height: 3.2em; }
+.service-audience { font-size: 0.82rem; color: var(--text-faint); margin-bottom: 1rem; font-style: italic; }
+.service-audience strong { color: var(--text-dim); font-style: normal; }
+
+/* Founder card */
+.founder-card { display: flex; gap: 1.4rem; padding: 1.8rem; border-radius: var(--radius); align-items: flex-start; }
+.founder-avatar { width: 84px; height: 84px; font-size: 1.6rem; flex-shrink: 0; border-radius: 22px; }
+.founder-card h3 { font-size: 1.2rem; }
+.founder-quote { font-style: italic; color: var(--text-dim); margin: 0.5rem 0 0.8rem; font-size: 0.95rem; }
+
+/* About side column */
+.about-side { display: flex; flex-direction: column; }
+.about-details { display: grid; gap: 0.7rem; margin-top: 1.5rem; }
+.about-bio { min-width: 0; }
+
+/* Skill groups */
+.skill-group { margin-bottom: 3rem; }
+.skill-group-head { margin-bottom: 1.4rem; }
+.skill-group-head h3 { font-size: 1.3rem; margin-bottom: 0.3rem; }
+.skill-group-head p { color: var(--text-dim); font-size: 0.92rem; max-width: 46rem; }
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+
+/* Footer contact block */
+.footer-contact p { color: var(--text-dim); font-size: 0.88rem; line-height: 1.7; }
+.footer-contact .footer-socials { margin-top: 1rem; }
+.footer-socials { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+
+/* Nav link underline active for multipage */
+.nav-links a.active { color: var(--accent); background: var(--accent-soft); font-weight: 600; }

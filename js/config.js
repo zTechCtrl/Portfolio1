@@ -1,14 +1,16 @@
 /* ============================================================
-   PORTFOLIO CONFIG — Edit everything here to customize the site
+   ZTECH ⚡(3.0) — Site content config. Edit everything here.
    ============================================================ */
 const PORTFOLIO = {
 
   site: {
     name: "zTech ⚡(3.0)",
     shortName: "zTech",
-    initials: "Z⚡",
-    tagline: "Full-Stack Development & Digital Solutions",
+    founder: "Ochieng Anthony",
+    founderRole: "Founder & Lead Engineer",
+    tagline: "Creative Media · Web Engineering · IT Solutions",
     email: "ztechsolutions02@gmail.com",
+    personalEmail: "omondianthony02@gmail.com",
     phone: "+254 746 510 652",
     phone2: "+254 710 705 376",
     whatsapp: "254746510652",
@@ -16,6 +18,8 @@ const PORTFOLIO = {
     location: "Nairobi, Kenya",
     availability: "Accepting New Projects & Long-Term Partnerships",
     responseTime: "We typically respond within 24 hours.",
+    hours: "Mon–Fri 8:00–17:00 EAT · Sat by appointment",
+    portfolioUrl: "https://anthony-portweb.netlify.app/",
     social: {
       github: "https://github.com/zTechCtrl",
       linkedin: "https://linkedin.com/company/ztechctrl",
@@ -25,32 +29,70 @@ const PORTFOLIO = {
     }
   },
 
-  navLinks: [
-    { id: "home", label: "Home" },
-    { id: "about", label: "About" },
-    { id: "skills", label: "Skills" },
-    { id: "projects", label: "Projects" },
-    { id: "experience", label: "Experience" },
-    { id: "services", label: "Services" },
-    { id: "testimonials", label: "Testimonials" },
-    { id: "blog", label: "Insights" },
-    { id: "contact", label: "Contact" }
+  pages: [
+    { id: "home",      label: "Home",      url: "index.html" },
+    { id: "about",     label: "About",     url: "about.html" },
+    { id: "services",  label: "Services",  url: "services.html" },
+    { id: "skills",    label: "Skills",    url: "skills.html" },
+    { id: "projects",  label: "Projects",  url: "projects.html" },
+    { id: "experience",label: "Experience",url: "experience.html" },
+    { id: "insights",  label: "Insights",  url: "insights.html" },
+    { id: "contact",   label: "Contact",   url: "contact.html" }
   ],
 
   hero: {
     headline: "We build digital products that businesses trust",
-    roles: ["Creative Design Team", "Video Production Studio", "Web Development", "IT Solutions"],
-    summary: "zTech is a team of designers, developers, and IT specialists who turn your ideas into reality. From graphic design and video production to web development and IT support, we deliver professional solutions on time, every time.",
-    cvLabel: "Download Company Profile",
-    cvFile: "assets/resume.pdf" // falls back to print dialog if file missing
+    roles: ["Creative Design & Branding", "Video Production", "Web Engineering", "IT & Technical Support"],
+    summary: "zTech ⚡(3.0) is a Nairobi-based creative technology company founded by Ochieng Anthony. We combine engineering rigor with visual craft — delivering web applications, brand identities, video content, and IT infrastructure for businesses that demand quality and reliability.",
+    ctaPrimary: { label: "Explore Our Services", url: "services.html" },
+    ctaSecondary: { label: "View Our Work", url: "projects.html" }
   },
 
+  pillars: [
+    {
+      icon: "code", title: "Web & Software Engineering",
+      desc: "Full-stack web applications, management systems, and databases built with PHP, Laravel, Python, JavaScript and MySQL.",
+      link: "services.html", linkLabel: "Our engineering services"
+    },
+    {
+      icon: "palette", title: "Creative Media & Branding",
+      desc: "Brand identity, print & digital graphic design, magazine layouts, posters, flyers — and video production for web and social.",
+      link: "services.html", linkLabel: "Our creative services"
+    },
+    {
+      icon: "shield", title: "IT & Technical Support",
+      desc: "System installation, networking, printer setup, preventive maintenance and telecom equipment support for teams and offices.",
+      link: "services.html", linkLabel: "Our IT services"
+    },
+    {
+      icon: "award", title: "Digital Presence",
+      desc: "Portfolio websites and digital publishing that make your brand look established, credible and easy to find.",
+      link: "projects.html", linkLabel: "See our work"
+    }
+  ],
+
   about: {
+    eyebrow: "About zTech ⚡(3.0)",
+    title: "Where engineering meets creative media",
     bio: [
-      "zTech was founded with a simple mission: help businesses grow through creative design, video production, and technology solutions. What started as a small team of passionate creatives and technicians has grown into a full-service digital agency serving clients across East Africa and beyond.",
-      "We believe great results come from the intersection of creative excellence and technical reliability. Whether we're designing a brand identity, producing a corporate video, building a website, or setting up your IT infrastructure, our focus is the same: deliver solutions that work, on time and within budget.",
-      "Our team brings together expertise in creative media, web development, video production, and IT support. We've helped startups launch their brands, businesses establish online presence, and organizations modernize their technology infrastructure."
+      "zTech ⚡(3.0) was founded by Ochieng Anthony in Nairobi, Kenya, on a simple conviction: businesses deserve technology partners who can both engineer reliable systems and craft beautiful, compelling media. Too often these disciplines live in separate agencies — we built zTech to close that gap.",
+      "On the engineering side, we design and build full-stack web applications and management systems using PHP, Laravel, Python, JavaScript and MySQL — from e-commerce stores to rental management platforms. We care about clean data models, secure authentication, and interfaces that staff actually enjoy using.",
+      "On the creative side, our design and video practice covers brand identity, print and digital graphics, magazine layouts, and social-first video content — the material that makes a business look established before a client ever reads a word.",
+      "We are also exploring applied machine learning and maintain a growing interest in how AI can accelerate both our engineering and media workflows — while keeping our foundations in dependable, well-tested systems.",
+      "Alongside project work, our IT practice keeps client offices running: system installation, structured cabling and networking, printer and telecom equipment setup, preventive maintenance, and inventory of IT & telecom assets."
     ],
+    founder: {
+      name: "Ochieng Anthony",
+      role: "Founder & Lead Engineer",
+      initials: "OA",
+      color: "#00d4ff",
+      quote: "I started zTech because I kept seeing businesses choose between a developer who couldn't design and a designer who couldn't code. Clients shouldn't have to make that trade-off.",
+      highlights: [
+        "Founded zTech ⚡(3.0) in Nairobi, blending software engineering with creative media",
+        "Hands-on experience across the full delivery lifecycle: discovery, design, build, QA, launch, handover",
+        "Portfolio: https://anthony-portweb.netlify.app/"
+      ]
+    },
     metrics: [
       { value: 5, suffix: "+", label: "Years in Business" },
       { value: 35, suffix: "+", label: "Projects Delivered" },
@@ -58,185 +100,184 @@ const PORTFOLIO = {
       { value: 95, suffix: "%", label: "Client Satisfaction" }
     ],
     details: [
-      { icon: "map-pin", label: "Location", value: "Nairobi, Kenya" },
-      { icon: "graduation-cap", label: "Expertise", value: "Creative Media, Web Dev, IT Support" },
-      { icon: "languages", label: "Industries", value: "Retail, Events, Corporate" },
+      { icon: "map-pin", label: "Headquarters", value: "Nairobi, Kenya" },
+      { icon: "graduation-cap", label: "Focus Areas", value: "Web Engineering · Creative Media · IT Support" },
+      { icon: "languages", label: "Sectors Served", value: "Retail · Events · Corporate · SMEs" },
       { icon: "clock", label: "Availability", value: "Accepting New Projects" },
-      { icon: "mail", label: "Email", value: "ztechsolutions02@gmail.com", copyable: true }
+      { icon: "mail", label: "Email", value: "ztechsolutions02@gmail.com", copyable: true },
+      { icon: "globe", label: "Founder Portfolio", value: "anthony-portweb.netlify.app", href: "https://anthony-portweb.netlify.app/" }
+    ],
+    values: [
+      { icon: "puzzle", title: "Problem Solving", desc: "We break complex business challenges into elegant, testable solutions." },
+      { icon: "users", title: "Collaboration", desc: "We treat every engagement as a partnership, not a transaction." },
+      { icon: "refresh", title: "Reliable Delivery", desc: "Clear scopes, honest timelines, and proactive communication." },
+      { icon: "message", title: "Plain Communication", desc: "We translate technical complexity into language stakeholders understand." }
     ]
   },
 
   skills: {
-    categories: ["All", "Creative Media", "Design Tools", "Editing Tools", "Web Development", "Programming", "IT Support"],
-    items: [
-      // Creative Media
-      { name: "Graphic Design", level: 95, exp: "5 yrs", cat: "Creative Media", icon: "palette" },
-      { name: "Video Editing", level: 90, exp: "4 yrs", cat: "Creative Media", icon: "zap" },
-      { name: "Video Production", level: 85, exp: "3 yrs", cat: "Creative Media", icon: "sparkles" },
-      { name: "Magazine Layout", level: 88, exp: "4 yrs", cat: "Creative Media", icon: "layout" },
-      { name: "Social Media Management", level: 92, exp: "4 yrs", cat: "Creative Media", icon: "share" },
-      // Design Tools
-      { name: "Adobe Photoshop", level: 94, exp: "5 yrs", cat: "Design Tools", icon: "palette" },
-      { name: "Adobe Illustrator", level: 90, exp: "4 yrs", cat: "Design Tools", icon: "pen-tool" },
-      { name: "Adobe InDesign", level: 88, exp: "4 yrs", cat: "Design Tools", icon: "layout" },
-      { name: "Canva", level: 95, exp: "5 yrs", cat: "Design Tools", icon: "palette" },
-      { name: "PosterMyWall", level: 90, exp: "3 yrs", cat: "Design Tools", icon: "award" },
-      // Editing Tools
-      { name: "Adobe Premiere Pro", level: 88, exp: "4 yrs", cat: "Editing Tools", icon: "zap" },
-      { name: "CapCut", level: 92, exp: "3 yrs", cat: "Editing Tools", icon: "sparkles" },
-      { name: "DaVinci Resolve", level: 85, exp: "3 yrs", cat: "Editing Tools", icon: "zap" },
-      // Web Development
-      { name: "HTML5", level: 95, exp: "5 yrs", cat: "Web Development", icon: "monitor" },
-      { name: "CSS3", level: 92, exp: "5 yrs", cat: "Web Development", icon: "palette" },
-      { name: "JavaScript", level: 85, exp: "3 yrs", cat: "Web Development", icon: "code" },
-      { name: "PHP", level: 88, exp: "4 yrs", cat: "Web Development", icon: "server" },
-      { name: "Laravel", level: 85, exp: "3 yrs", cat: "Web Development", icon: "server" },
-      // Programming
-      { name: "Python", level: 85, exp: "3 yrs", cat: "Programming", icon: "cpu" },
-      { name: "PHP Programming", level: 88, exp: "4 yrs", cat: "Programming", icon: "code" },
-      // IT Support
-      { name: "System Installation", level: 95, exp: "6 yrs", cat: "IT Support", icon: "shield" },
-      { name: "Networking", level: 90, exp: "5 yrs", cat: "IT Support", icon: "share" },
-      { name: "Printer Setup", level: 92, exp: "5 yrs", cat: "IT Support", icon: "terminal" },
-      { name: "IT Maintenance", level: 94, exp: "6 yrs", cat: "IT Support", icon: "shield" }
+    filters: ["All", "Web & Programming", "Creative & Video", "IT & Infrastructure"],
+    groups: {
+      "Web & Programming": {
+        desc: "Engineering foundations for modern web systems — from handcrafted HTML/CSS to Laravel frameworks and data-driven applications.",
+        items: [
+          { name: "HTML5", level: 95, icon: "monitor", note: "Semantic markup, accessibility, SEO-ready structure" },
+          { name: "CSS3", level: 92, icon: "palette", note: "Responsive layouts, animations, design systems" },
+          { name: "JavaScript", level: 88, icon: "code", note: "DOM manipulation, fetch APIs, interactive UI" },
+          { name: "PHP", level: 88, icon: "server", note: "Server-side scripting, MVC patterns, APIs" },
+          { name: "Laravel", level: 85, icon: "server", note: "Eloquent ORM, auth, migrations, Blade views" },
+          { name: "Python", level: 82, icon: "cpu", note: "Scripting, automation, data processing" },
+          { name: "MySQL", level: 86, icon: "database", note: "Schema design, queries, indexing, backups" },
+          { name: "ML Foundations", level: 60, icon: "sparkles", note: "Exploring applied machine learning & AI workflows" }
+        ]
+      },
+      "Creative & Video": {
+        desc: "A full creative media practice — brand graphics, print layouts, and video content produced to broadcast standard.",
+        items: [
+          { name: "Graphic Design", level: 95, icon: "palette", note: "Posters, flyers, covers, banners & campaign visuals" },
+          { name: "Brand Identity", level: 90, icon: "award", note: "Logos, guidelines, visual systems & brand kits" },
+          { name: "Magazine Layout", level: 88, icon: "layout", note: "Multi-page editorial design & print layouts" },
+          { name: "Video Production", level: 88, icon: "zap", note: "Scripting, shooting, editing & delivery" },
+          { name: "Social Media Content", level: 92, icon: "share", note: "Platform-native posts, stories & ad creatives" },
+          { name: "Adobe Photoshop", level: 94, icon: "palette", note: "Photo editing, composites, retouching" },
+          { name: "Adobe Illustrator", level: 90, icon: "pen-tool", note: "Vector logos, illustrations, print-ready art" },
+          { name: "Adobe InDesign", level: 88, icon: "layout", note: "Print & digital publications, magazines" },
+          { name: "Adobe Premiere Pro", level: 88, icon: "zap", note: "Professional timeline editing & multicam" },
+          { name: "DaVinci Resolve", level: 85, icon: "zap", note: "Color grading, VFX, audio post" },
+          { name: "CapCut", level: 92, icon: "sparkles", note: "Fast social-first editing & captions" },
+          { name: "Canva / PosterMyWall", level: 93, icon: "palette", note: "Rapid design production at scale" }
+        ]
+      },
+      "IT & Infrastructure": {
+        desc: "Hands-on IT operations — from fresh installs to preventive maintenance, keeping business technology running.",
+        items: [
+          { name: "System Installation", level: 95, icon: "monitor", note: "OS installs, drivers, software deployment" },
+          { name: "Windows Setup", level: 93, icon: "monitor", note: "Windows installation, updates & configuration" },
+          { name: "Data Networking", level: 90, icon: "share", note: "LAN/WAN setup, structured cabling, Wi-Fi" },
+          { name: "Telecom Equipment", level: 88, icon: "phone", note: "PBX, VoIP, routers & signal systems" },
+          { name: "Printer Setup", level: 92, icon: "terminal", note: "Install, network & troubleshoot printers" },
+          { name: "PC/Laptop Formatting", level: 94, icon: "cpu", note: "Secure wipe, OS reinstall, data migration" },
+          { name: "Preventive Maintenance", level: 93, icon: "shield", note: "Scheduled checks, updates, hardware health" },
+          { name: "IT Asset Inventory", level: 85, icon: "database", note: "Equipment registers, licenses & lifecycle tracking" }
+        ]
+      }
+    }
+  },
+
+  services: {
+    process: [
+      { step: "01", title: "Discovery & Scope", desc: "We learn your goals, audience and constraints, then agree a clear scope, timeline and budget." },
+      { step: "02", title: "Design & Architecture", desc: "Wireframes, system design or creative direction — the blueprint before we build." },
+      { step: "03", title: "Build & QA", desc: "We develop, test and refine with you at each milestone until it meets the brief." },
+      { step: "04", title: "Launch & Handover", desc: "Deployment, documentation and knowledge transfer — plus ongoing support options." }
     ],
-    softSkills: [
-      { icon: "puzzle", title: "Problem Solving", desc: "We break complex business challenges into elegant, scalable technical solutions." },
-      { icon: "users", title: "Collaboration", desc: "We work closely with our clients, treating every project as a true partnership." },
-      { icon: "refresh", title: "Agile Delivery", desc: "We ship iteratively with tight feedback loops, ensuring we're always aligned with your goals." },
-      { icon: "message", title: "Clear Communication", desc: "We translate technical complexity into language stakeholders understand — no surprises." }
+    items: [
+      {
+        icon: "code", title: "Web Applications & Management Systems",
+        desc: "Custom full-stack systems for operations, sales and administration — from e-commerce stores to rental and inventory management.",
+        scope: ["Requirements analysis & system design", "Laravel/PHP/MySQL/JavaScript development", "Admin dashboards & reporting", "Hosting, deployment & handover docs"],
+        audience: "SMEs, retailers, property managers, service businesses",
+        cta: "Request Quote"
+      },
+      {
+        icon: "palette", title: "Brand Identity, Print & Digital Design",
+        desc: "Complete visual identities and marketing collateral — logos, posters, flyers, covers, magazine layouts and social graphics.",
+        scope: ["Logo & brand guidelines", "Print-ready posters, flyers & covers", "Magazine & publication layouts", "Social media design systems"],
+        audience: "Startups, event organizers, publishers, corporate teams",
+        cta: "Request Quote"
+      },
+      {
+        icon: "zap", title: "Video Production & Content Management",
+        desc: "End-to-end video for events, products and brands — plus ongoing social media content management.",
+        scope: ["Event & corporate videography", "Editing, motion graphics & color grading", "Short-form social video series", "Content calendars & channel management"],
+        audience: "Events companies, corporates, brands, creators",
+        cta: "Request Quote"
+      },
+      {
+        icon: "shield", title: "IT Support, Setup & Maintenance",
+        desc: "Reliable technical operations for offices and teams — installation, networking, printers, telecom and preventive care.",
+        scope: ["Workstation & server setup", "Networking & structured cabling", "Printer/telecom installation", "Preventive maintenance contracts"],
+        audience: "Offices, schools, NGOs, growing SMEs",
+        cta: "Request Quote"
+      },
+      {
+        icon: "monitor", title: "Portfolio & Business Websites",
+        desc: "Fast, credible websites that present your work and services professionally — engineered to be found.",
+        scope: ["Responsive business websites", "Portfolio/showcase sites", "CMS integration & SEO basics", "Domain, hosting & handover"],
+        audience: "Professionals, freelancers, small businesses",
+        cta: "Request Quote"
+      },
+      {
+        icon: "share", title: "Social Media & Digital Publishing",
+        desc: "Consistent, on-brand content across platforms — design, captions, scheduling and performance review.",
+        scope: ["Content strategy & calendar", "Graphic & video asset production", "Posting & community engagement", "Monthly analytics reporting"],
+        audience: "Brands, venues, professionals, NGOs",
+        cta: "Request Quote"
+      }
     ]
   },
 
   projects: {
-    filters: ["All", "Graphic Design", "Video Production", "Web Development", "IT Solutions"],
+    filters: ["All", "Web Systems", "Creative & Design", "Web Portfolios"],
     items: [
       {
-        title: "Brand Identity for Nairobi Startup",
-        desc: "Complete visual identity design including logo, brand guidelines, and marketing materials for a tech startup launching in Nairobi.",
-        category: "Graphic Design",
-        tech: ["Adobe Photoshop", "Adobe Illustrator", "Canva"],
+        title: "E-Commerce Website",
+        desc: "A responsive online store with customizable product catalogs and structured product presentation for retail clients.",
+        category: "Web Systems",
+        tech: ["Laravel", "MySQL", "JavaScript", "HTML/CSS"],
         live: "#",
-        repo: "#",
         color: "#00d4ff",
         caseStudy: {
-          problem: "A Nairobi-based fintech startup needed a complete brand identity before launch. They had no visual presence and needed professional design to attract investors and customers.",
-          architecture: "Designed a cohesive brand system including logo, color palette, typography, and brand guidelines. Created marketing materials: posters, business cards, and social media templates.",
-          features: ["Custom logo design with multiple format outputs", "Brand guidelines document", "Poster and flyer templates", "Social media asset kit"],
-          challenges: "Balancing modern fintech aesthetics with Kenyan cultural elements required multiple iterations and stakeholder feedback sessions.",
-          outcome: "Client launched with a cohesive brand identity that helped secure seed funding. Brand templates now used across all marketing channels."
+          problem: "A retail client needed a professional online storefront to sell products beyond their physical location, with a catalog easy for non-technical staff to manage.",
+          architecture: "Laravel MVC application with MySQL for products, orders and customers; Blade templates for storefront and admin panel; vanilla JS for cart interactions.",
+          features: ["Product catalog with categories & search", "Admin panel for inventory & orders", "Shopping cart & checkout flow", "Mobile-responsive design", "Order status notifications"],
+          challenges: "Keeping the admin experience simple for non-technical staff while supporting real e-commerce workflows required careful UX iteration.",
+          outcome: "Client now sells online alongside their physical store, with staff managing products independently."
         }
       },
       {
-        title: "Corporate Event Video Production",
-        desc: "Full video production for a large corporate event including filming, editing, motion graphics, and final delivery for online distribution.",
-        category: "Video Production",
-        tech: ["Adobe Premiere Pro", "CapCut", "DaVinci Resolve"],
+        title: "Rental Management System",
+        desc: "A full-stack system for managing rental clients, units and payments with a clean, straightforward interface.",
+        category: "Web Systems",
+        tech: ["PHP", "MySQL", "HTML/CSS", "JavaScript"],
         live: "#",
-        repo: "#",
-        color: "#ff40d4",
-        caseStudy: {
-          problem: "A client needed professional video coverage of their annual corporate conference with 500+ attendees. They needed highlight reels, interviews, and promotional content.",
-          architecture: "Filmed with professional equipment, edited in Premiere Pro for timeline management, used DaVinci Resolve for color grading, and CapCut for social media optimization.",
-          features: ["Multi-camera event coverage", "Interview segments with executives", "Highlight reel for social media", "Color-graded final deliverables"],
-          challenges: "Managing multiple camera angles and audio sources in post-production required careful organization and efficient workflow.",
-          outcome: "Delivered 15 videos total including main event coverage, interviews, and promotional clips. Client reported 40% increase in social media engagement."
-        }
-      },
-      {
-        title: "E-commerce Website for Local Retailer",
-        desc: "Custom e-commerce website built with HTML, CSS, JavaScript, and PHP for a Nairobi-based retailer to sell products online.",
-        category: "Web Development",
-        tech: ["HTML5", "CSS3", "JavaScript", "PHP"],
-        live: "#",
-        repo: "#",
         color: "#00ff88",
         caseStudy: {
-          problem: "A local retailer had no online presence and was losing customers to competitors with e-commerce capabilities. They needed a simple, affordable online store.",
-          architecture: "Built a responsive website with product catalog, shopping cart, and checkout system using PHP for backend and JavaScript for frontend interactivity.",
-          features: ["Product catalog with categories", "Shopping cart functionality", "Payment integration", "Mobile-responsive design"],
-          challenges: "Learning curve with PHP backend integration and ensuring secure payment processing required additional research and testing.",
-          outcome: "Website launched successfully with 50+ products. Client reported 25% increase in sales within first 3 months."
+          problem: "A property manager tracked rentals and payments across spreadsheets and notebooks — prone to errors, disputes and lost records.",
+          architecture: "Custom PHP + MySQL application with role-based access, relational schema for units/tenants/payments, and a dashboard-first UI.",
+          features: ["Tenant & unit registry", "Rent payment tracking & receipts", "Occupancy & vacancy reports", "Search & filtering across records"],
+          challenges: "Modeling flexible payment schedules (monthly, quarterly, yearly) without over-complicating the schema.",
+          outcome: "The client eliminated spreadsheet errors and can now produce occupancy reports in seconds."
         }
       },
       {
-        title: "Magazine Layout Design",
-        desc: "Complete magazine layout design including cover, articles, advertisements, and consistent visual style for a quarterly publication.",
-        category: "Graphic Design",
-        tech: ["Adobe InDesign", "Adobe Photoshop", "Adobe Illustrator"],
+        title: "Creative Design Portfolio",
+        desc: "Event posters, flyers, magazine covers and brand-aligned social visuals for clients across Nairobi.",
+        category: "Creative & Design",
+        tech: ["Adobe Photoshop", "Illustrator", "InDesign", "Canva"],
         live: "#",
-        repo: "#",
-        color: "#00d4ff",
-        caseStudy: {
-          problem: "A quarterly magazine needed professional layout design to compete with established publications. They had no in-house design team.",
-          architecture: "Created a master template in Adobe InDesign with consistent grid, typography, and style guides. Designed custom graphics and imagery in Photoshop and Illustrator.",
-          features: ["Master page templates for consistency", "Custom typography and fonts", "Professional cover design", "Advertisement layouts"],
-          challenges: "Managing large document sizes and ensuring print-ready output quality required careful attention to file organization and export settings.",
-          outcome: "Successfully delivered 4 issues with consistent design quality. Subscriber base grew by 20% after redesign."
-        }
-      },
-      {
-        title: "Office Network Setup & IT Support",
-        desc: "Complete IT infrastructure setup for a new office including network configuration, printer setup, and ongoing maintenance support.",
-        category: "IT Solutions",
-        tech: ["Networking", "System Installation", "Hardware Setup"],
-        live: "#",
-        repo: "#",
         color: "#ff40d4",
         caseStudy: {
-          problem: "A growing company moved to a new office with no existing IT infrastructure. They needed complete setup for 30 workstations and shared resources.",
-          architecture: "Configured wired and wireless network, set up shared printers, installed systems on all workstations, and established backup and maintenance protocols.",
-          features: ["Network configuration for 30+ devices", "Shared printer setup", "System installation and configuration", "Ongoing maintenance support"],
-          challenges: "Coordinating with multiple vendors and ensuring compatibility between different hardware required careful planning and testing.",
-          outcome: "Office fully operational within 5 days. Zero downtime in first 6 months with proactive maintenance schedule."
+          problem: "Clients launching events and publications needed print-ready and social-ready visuals fast, with consistent brand quality.",
+          architecture: "A repeatable design workflow: brand discovery → concept sketches → vector/digital production → print & social export packs.",
+          features: ["Event posters & flyers", "Magazine covers & layouts", "Social media visual kits", "Print-ready files with bleed & CMYK"],
+          challenges: "Delivering print-perfect files (bleed, DPI, CMYK) alongside screen-optimized social assets from one design.",
+          outcome: "A growing client roster now orders design packs quarterly; turnaround is consistently under 5 working days."
         }
       },
       {
-        title: "Social Media Campaign Graphics",
-        desc: "Comprehensive social media graphics package including posts, stories, and advertisements for a product launch campaign.",
-        category: "Graphic Design",
-        tech: ["Canva", "Adobe Photoshop", "PosterMyWall"],
-        live: "#",
-        repo: "#",
-        color: "#00ff88",
+        title: "Portfolio Websites",
+        desc: "Personal web showcases highlighting UX and visual craft — including our founder's own portfolio.",
+        category: "Web Portfolios",
+        tech: ["HTML/CSS", "JavaScript", "Netlify"],
+        live: "https://anthony-portweb.netlify.app/",
+        color: "#8b5cf6",
         caseStudy: {
-          problem: "A brand launching a new product needed cohesive social media graphics across multiple platforms for a 3-month campaign.",
-          architecture: "Created a design system with consistent colors, typography, and visual elements. Produced graphics for Instagram, Facebook, Twitter, and LinkedIn using appropriate dimensions.",
-          features: ["50+ social media graphics", "Platform-specific dimensions", "Animated story content", "Advertisement designs"],
-          challenges: "Maintaining brand consistency across different platform requirements and optimizing for various display sizes required systematic approach.",
-          outcome: "Campaign achieved 150% engagement target. Client continues to use the design system for ongoing content."
-        }
-      },
-      {
-        title: "Automated Data Processing Script",
-        desc: "Custom Python script to automate data processing tasks for a business, reducing manual work from hours to minutes.",
-        category: "Web Development",
-        tech: ["Python", "Automation"],
-        live: "#",
-        repo: "#",
-        color: "#00d4ff",
-        caseStudy: {
-          problem: "A business was spending 4+ hours daily manually processing data from multiple sources. This was error-prone and inefficient.",
-          architecture: "Built a Python script to automatically fetch, process, and consolidate data from multiple sources into a unified format with error handling and logging.",
-          features: ["Automated data fetching", "Data validation and cleaning", "Automated report generation", "Error logging and alerts"],
-          challenges: "Handling inconsistent data formats and edge cases required robust error handling and extensive testing.",
-          outcome: "Reduced processing time from 4 hours to 5 minutes. Zero errors in production over 3 months of use."
-        }
-      },
-      {
-        title: "Promotional Video Series",
-        desc: "Series of short promotional videos for social media showcasing product features and benefits with professional editing and motion graphics.",
-        category: "Video Production",
-        tech: ["Adobe Premiere Pro", "CapCut", "DaVinci Resolve"],
-        live: "#",
-        repo: "#",
-        color: "#ff40d4",
-        caseStudy: {
-          problem: "A product launch needed engaging video content to explain features and drive social media engagement.",
-          architecture: "Produced 10 short videos (15-60 seconds each) with professional editing, motion graphics, and optimized output for social media platforms.",
-          features: ["10 short promotional videos", "Motion graphics and animations", "Platform-optimized exports", "Consistent branding throughout"],
-          challenges: "Creating engaging content within short timeframes while maintaining quality required efficient editing workflows.",
-          outcome: "Videos collectively reached 50K+ views with 8% engagement rate. Client continues to produce similar content."
+          problem: "Professionals and creatives needed portfolio sites that look as good as their work — fast, elegant, and easy to update.",
+          architecture: "Handcrafted static sites with semantic HTML, modern CSS and subtle JS interactions, deployed on Netlify for free global hosting.",
+          features: ["Responsive, fast-loading pages", "Project showcase layouts", "Contact & socials integration", "Custom domain support"],
+          challenges: "Balancing visual flair with sub-second load times — solved with lightweight code and optimized assets.",
+          outcome: "Live example: anthony-portweb.netlify.app — a founder portfolio that doubles as our design calling card."
         }
       }
     ]
@@ -245,229 +286,152 @@ const PORTFOLIO = {
   experience: {
     work: [
       {
-        role: "Full-Service Digital Agency",
+        role: "Founder & Lead Engineer",
         org: "zTech ⚡(3.0)",
         period: "2020 — Present",
         location: "Nairobi, Kenya",
         points: [
-          "Delivered 48+ full-stack projects for clients across e-commerce, fintech, and healthcare",
-          "Built a reputation for on-time delivery and scalable, maintainable code",
-          "Expanded team from 2 founders to 6 full-time developers and designers",
-          "Established partnerships with cloud providers and payment gateways"
+          "Built and lead a creative-technology practice spanning web engineering, design and IT services",
+          "Delivered 35+ client projects across retail, events, corporate and SME sectors",
+          "Own the full delivery lifecycle: discovery, scoping, design, build, QA, launch & support",
+          "Established long-term maintenance relationships with recurring IT & content clients"
         ]
       },
       {
-        role: "Freelance Development Studio",
-        org: "zTech Solutions",
+        role: "IT & Technical Support Specialist",
+        org: "Independent Practice",
         period: "2018 — 2020",
         location: "Nairobi, Kenya",
         points: [
-          "Founded as a two-person team focusing on MVP development for startups",
-          "Shipped 15+ web and mobile applications with 100% client retention",
-          "Specialized in React/Node.js stacks and responsive UI design",
-          "Built our internal component library and deployment pipeline"
+          "Provided system installation, networking and printer/telecom setup for offices and schools",
+          "Built a client base that later became zTech's first engineering and design customers",
+          "Developed the hands-on infrastructure expertise that now anchors our IT practice"
         ]
       }
     ],
     education: [
       {
-        role: "Company Formation & Registration",
-        org: "Kenya Business Registration Service",
-        period: "2020",
+        role: "Founder Background",
+        org: "Self-Directed Engineering & Design Practice",
+        period: "2016 — Present",
         location: "Nairobi, Kenya",
         points: [
-          "Officially registered zTech Solutions as a limited company",
-          "Established governance structure and operational policies"
-        ]
-      },
-      {
-        role: "Founding Team Background",
-        org: "University of Nairobi & JKUAT",
-        period: "2014 — 2018",
-        location: "Nairobi, Kenya",
-        points: [
-          "Co-founders graduated with Computer Science degrees",
-          "Early freelancing and internship experience at local tech firms"
+          "Formal foundation in computer science supplemented by continuous self-study",
+          "Hands-on delivery across PHP/Laravel, JavaScript, Python and the Adobe creative suite",
+          "Active interest in applied machine learning and AI-assisted development workflows"
         ]
       }
     ],
     certs: [
       {
-        role: "AWS Partner Program",
-        org: "Amazon Web Services",
-        period: "2023",
+        role: "Founder Portfolio",
+        org: "Personal Showcase",
+        period: "Live",
         location: "Online",
-        points: ["Joined AWS Partner Network for cloud solutions delivery"]
+        points: ["https://anthony-portweb.netlify.app/ — a curated selection of engineering and design work"]
       },
       {
-        role: "Google Cloud Partner",
-        org: "Google Cloud",
-        period: "2022",
-        location: "Online",
-        points: ["Google Cloud certified infrastructure partner"]
+        role: "Client References",
+        org: "zTech ⚡(3.0) Clients",
+        period: "Ongoing",
+        location: "Nairobi & Remote",
+        points: ["Repeat engagements and referrals across retail, events and corporate sectors"]
       },
       {
-        role: "Tech Community Sponsorship",
-        org: "Nairobi Tech Meetups",
-        period: "2021 — Present",
+        role: "Community & Mentorship",
+        org: "Nairobi Tech Community",
+        period: "Ongoing",
         location: "Nairobi, Kenya",
-        points: [
-          "Regular sponsor of local developer meetups and hackathons",
-          "Mentorship program for junior developers in Nairobi"
-        ]
+        points: ["Shares knowledge with early-career developers and designers in Nairobi's tech scene"]
       }
     ]
   },
 
-  services: [
-    {
-      icon: "palette",
-      title: "Graphic Design & Branding",
-      desc: "Professional visual design for posters, flyers, covers, and complete brand identity.",
-      deliverables: ["Poster & Flyer Design", "Book/Magazine Layouts", "Brand Identity & Logos", "Social Media Graphics"]
-    },
-    {
-      icon: "zap",
-      title: "Video Production & Editing",
-      desc: "Full video production services from concept to final edit using industry-standard tools.",
-      deliverables: ["Video Editing & Post-Production", "Motion Graphics", "Social Media Video Content", "Promotional Videos"]
-    },
-    {
-      icon: "monitor",
-      title: "Web Development",
-      desc: "Custom websites built with HTML, CSS, JavaScript, and PHP for any business need.",
-      deliverables: ["Responsive Websites", "Web Applications", "E-commerce Solutions", "Website Maintenance"]
-    },
-    {
-      icon: "code",
-      title: "Custom Software Development",
-      desc: "Tailored solutions using Python and PHP to automate and streamline your business processes.",
-      deliverables: ["Custom Applications", "Automation Scripts", "API Integration", "Database Solutions"]
-    },
-    {
-      icon: "shield",
-      title: "IT Support & Maintenance",
-      desc: "Comprehensive technical support for systems, networks, and office equipment.",
-      deliverables: ["System Installation & Setup", "Network Configuration", "Printer & Hardware Setup", "Ongoing Maintenance"]
-    },
-    {
-      icon: "share",
-      title: "Social Media Management",
-      desc: "Complete social media strategy and content management to grow your online presence.",
-      deliverables: ["Content Creation", "Platform Management", "Engagement Strategy", "Analytics & Reporting"]
-    }
-  ],
-
   testimonials: [
     {
-      quote: "zTech delivered our e-commerce platform ahead of schedule. The team understood our business needs and built a solution that scaled with our growth. We've seen a 40% increase in online sales since launch.",
+      quote: "zTech built our online store and brand identity in one engagement. One team handled both — no brief had to be explained twice. Sales are up and the brand finally looks the part.",
       name: "Sarah Kim",
-      role: "CEO",
-      org: "ShopNova Kenya",
-      rating: 5,
-      initials: "SK",
-      color: "#00d4ff"
+      role: "Owner",
+      org: "Nairobi Retail Co.",
+      rating: 5, initials: "SK", color: "#00d4ff"
     },
     {
-      quote: "Working with zTech on our fintech dashboard was a great experience. They communicated clearly throughout the project and delivered a polished, performant product. Highly recommended for any serious business.",
+      quote: "They manage our social media and produce our event videos. Professional, reliable, and the content actually performs — our last product launch video passed 20K views.",
       name: "Marcus Chen",
-      role: "CTO",
-      org: "M-Pesa Lite",
-      rating: 5,
-      initials: "MC",
-      color: "#ff40d4"
+      role: "Marketing Lead",
+      org: "Savanna Events",
+      rating: 5, initials: "MC", color: "#ff40d4"
     },
     {
-      quote: "We needed a complete brand overhaul and new website in 6 weeks. zTech delivered in 5, and the results exceeded our expectations. Our conversion rate jumped 23% in the first month.",
+      quote: "Our office network and printers kept failing. zTech set everything up properly and now does monthly maintenance — zero downtime in 8 months. Worth every shilling.",
       name: "Elena Rodriguez",
-      role: "Marketing Director",
-      org: "GreenLeaf Foods",
-      rating: 5,
-      initials: "ER",
-      color: "#00ff88"
+      role: "Office Administrator",
+      org: "Westlands Logistics",
+      rating: 5, initials: "ER", color: "#00ff88"
     },
     {
-      quote: "The zTech team rebuilt our legacy system into a modern cloud architecture. They reduced our hosting costs by 60% while improving performance. Professional, reliable, and technical.",
+      quote: "The rental management system replaced three spreadsheets and a lot of arguments. Clean, simple, and our staff actually use it without training.",
       name: "David Okafor",
-      role: "Operations Manager",
-      org: "Nairobi Logistics",
-      rating: 5,
-      initials: "DO",
-      color: "#00d4ff"
-    },
-    {
-      quote: "From the first call to launch, zTech was professional and responsive. They built a custom CRM that fits our workflow perfectly. Our team productivity has increased significantly.",
-      name: "Priya Sharma",
-      role: "Founder",
-      org: "Safari Tours",
-      rating: 5,
-      initials: "PS",
-      color: "#ff40d4"
-    },
-    {
-      quote: "We've worked with several agencies before — zTech is different. They deliver on their promises, communicate proactively, and the code quality is excellent. A trusted long-term partner.",
-      name: "James Wilson",
-      role: "Managing Director",
-      org: "Apex Construction",
-      rating: 5,
-      initials: "JW",
-      color: "#00ff88"
+      role: "Property Manager",
+      org: "Kilimani Estates",
+      rating: 5, initials: "DO", color: "#8b5cf6"
     }
   ],
 
-  blog: {
+  insights: {
     posts: [
       {
-        title: "Why Businesses in Nairobi Need Professional Video Content",
-        excerpt: "The growing importance of video content for Kenyan businesses — from social media marketing to corporate communications.",
-        category: "Video Production",
-        date: "Nov 18, 2025",
-        readTime: "7 min read",
+        title: "Why Nairobi Businesses Need Both a Developer and a Designer",
+        excerpt: "The false economy of splitting engineering and creative work across agencies — and how integrated delivery saves time and money.",
+        category: "Strategy",
+        date: "Nov 18, 2025", readTime: "6 min read",
         content: [
-          "Video content has become essential for businesses in Nairobi and across Kenya. From social media marketing to corporate communications, video is the most engaging way to reach your audience.",
-          "At zTech, we've seen firsthand how businesses that invest in professional video content see higher engagement rates and better brand recall. A well-produced video can tell your story in ways that text and images simply can't.",
-          "For social media, short-form content (15-60 seconds) performs exceptionally well. Platforms like TikTok, Instagram Reels, and Facebook Stories prioritize video content, making it easier to reach new audiences organically.",
-          "Corporate videos are equally important. Whether it's event coverage, product demonstrations, or executive interviews, professional video builds credibility and trust with your stakeholders.",
-          "The key is consistency. Regular video content keeps your audience engaged and shows that your business is active and dynamic. Start with what you can manage — even one quality video per month can make a significant impact."
+          "Most Nairobi SMEs we meet have the same story: they hired a developer for the website and a separate designer for the brand — and spent weeks reconciling the two.",
+          "Integrated delivery fixes this. When engineering and design sit in the same team, handoffs disappear. The developer understands why a layout constraint exists; the designer understands what's cheap or expensive to build.",
+          "The result isn't just faster delivery — it's coherence. Your brand, your website and your videos all speak with one voice because they were made by one team.",
+          "At zTech, that's the model: creative media and technical engineering under one roof, so your project never loses context between disciplines."
         ]
       },
       {
-        title: "Building Affordable Websites for Kenyan SMEs",
-        excerpt: "How small and medium enterprises in Kenya can establish an online presence without breaking the bank.",
-        category: "Web Development",
-        date: "Oct 30, 2025",
-        readTime: "6 min read",
+        title: "Choosing the Right Stack for a Kenyan Business Website",
+        excerpt: "PHP and Laravel still power most of the web for good reasons — performance, hosting availability, and maintainability for local teams.",
+        category: "Engineering",
+        date: "Oct 30, 2025", readTime: "7 min read",
         content: [
-          "Many small and medium enterprises in Kenya operate without a website, missing out on potential customers who search online. The perception is that websites are expensive and complicated — but they don't have to be.",
-          "At zTech, we specialize in building affordable, functional websites using proven technologies like HTML, CSS, JavaScript, and PHP. These technologies are reliable, well-supported, and don't require expensive licenses or specialized hosting.",
-          "A basic website can include essential features: your services, contact information, and a way for customers to reach you. This alone can significantly increase your visibility and credibility.",
-          "For businesses that need more, we can add e-commerce functionality, contact forms, and even custom features. The key is to start with what you need and grow from there.",
-          "Having a website also improves your business's professionalism. When potential clients search for you online, finding a well-designed website builds trust. In Nairobi's competitive market, this can be the difference between winning and losing a client."
+          "Framework trends come and go, but for Kenyan SMEs the practical questions are: what hosts easily, what local developers can maintain, and what won't surprise you with costs.",
+          "That's why we default to PHP + Laravel + MySQL for management systems and e-commerce. Hosting is everywhere and affordable, the framework is battle-tested, and any competent PHP developer can pick it up.",
+          "JavaScript handles the interactive layer; Python covers scripting and automation needs. We avoid exotic stacks that create vendor lock-in or hiring risk for our clients.",
+          "The stack serves the business — not the other way around."
         ]
       },
       {
-        title: "The Importance of Professional IT Support for Growing Businesses",
-        excerpt: "Why every growing business in Kenya needs reliable IT support to avoid costly downtime and security risks.",
+        title: "Preventive IT Maintenance: The Cheapest Insurance for Your Office",
+        excerpt: "Why scheduled maintenance beats emergency repairs — and what a sensible monthly routine looks like for a typical Nairobi office.",
         category: "IT Support",
-        date: "Sep 22, 2025",
-        readTime: "5 min read",
+        date: "Sep 22, 2025", readTime: "5 min read",
         content: [
-          "As businesses in Kenya grow, their IT needs become more complex. Without proper support, system failures, network issues, and security breaches can cause significant downtime and lost revenue.",
-          "At zTech, we've helped numerous businesses set up their IT infrastructure from scratch. This includes network configuration, system installation, printer setup, and ongoing maintenance.",
-          "The most common issue we see is reactive rather than proactive IT management. Waiting until something breaks before calling for support is always more expensive and disruptive than regular maintenance.",
-          "Proactive IT support includes regular system updates, security checks, and performance monitoring. This prevents problems before they occur and keeps your business running smoothly.",
-          "For businesses with remote or hybrid work arrangements, proper network setup and security are even more critical. VPNs, secure access protocols, and reliable connectivity are essential for productivity.",
-          "Investing in professional IT support isn't just about fixing problems — it's about preventing them and enabling your business to grow without technical limitations."
+          "The most expensive IT call is the one you didn't schedule. Dust-clogged machines, failing capacitors and unpatched systems fail at the worst possible moment — usually before a deadline.",
+          "A sensible preventive routine is simple: monthly physical cleaning, OS and driver updates, disk health checks, backup verification, and a quarterly review of licenses and warranties.",
+          "For offices of 10–50 workstations this takes a few hours a month and prevents the failures that cost days of productivity.",
+          "zTech offers maintenance contracts built around exactly this — predictable, scheduled, and documented."
         ]
       }
     ]
   },
 
   contact: {
-    services: ["Graphic Design", "Video Production", "Web Development", "IT Support", "Social Media Management", "Multiple Services", "Other / Not Sure"],
-    budgets: ["Under $5K", "$5K – $15K", "$15K – $50K", "$50K+", "Retainer / Ongoing", "Just exploring"]
+    formServices: ["Web Application / Management System", "E-commerce Website", "Brand Identity & Graphic Design", "Video Production / Social Content", "Portfolio / Business Website", "IT Support / Setup / Maintenance", "Other / Not Sure"],
+    budgets: ["Under KES 20,000", "KES 20,000 – 75,000", "KES 75,000 – 250,000", "KES 250,000+", "Retainer / Ongoing", "Just exploring"],
+    channels: [
+      { icon: "mail", label: "Company Email", value: "ztechsolutions02@gmail.com", href: "mailto:ztechsolutions02@gmail.com", copyable: true },
+      { icon: "mail", label: "Founder Email", value: "omondianthony02@gmail.com", href: "mailto:omondianthony02@gmail.com", copyable: true },
+      { icon: "phone", label: "Phone", value: "+254 746 510 652", href: "tel:+254746510652" },
+      { icon: "whatsapp", label: "WhatsApp", value: "+254 710 705 376", href: "https://wa.me/254710705376" },
+      { icon: "map-pin", label: "Location", value: "Nairobi, Kenya" },
+      { icon: "clock", label: "Business Hours", value: "Mon–Fri 8:00–17:00 EAT" },
+      { icon: "globe", label: "Founder Portfolio", value: "anthony-portweb.netlify.app", href: "https://anthony-portweb.netlify.app/" }
+    ]
   }
 };
 
-// Prevent accidental override
 Object.freeze(PORTFOLIO);

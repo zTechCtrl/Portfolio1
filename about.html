@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — zTech ⚡(3.0)</title>
+  <meta name="description" content="The story of zTech ⚡(3.0) — a Nairobi creative-technology company founded by Ochieng Anthony, bridging engineering and creative media." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=11" />
+</head>
+<body data-page="about">
+  <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+  <header class="navbar" id="navbar"><div id="site-header"></div></header>
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation"></aside>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-tag" id="about-eyebrow">About Us</span>
+        <h1 class="page-title" id="about-title">Our story</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-grid">
+        <div class="about-bio reveal" id="about-bio"></div>
+        <div class="about-side">
+          <div id="founder-card"></div>
+          <div class="about-details" id="about-details" style="margin-top:1.5rem"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="about-metrics" id="about-metrics"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">How We Work</span>
+          <h2 class="section-title">Our core values</h2>
+        </div>
+        <div class="soft-grid" id="values-grid" style="max-width:980px;margin:0 auto"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div id="site-footer"></div></footer>
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close dialog">✕</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/config.js?v=1"></script>
+  <script src="js/app.js?v=1"></script>
+</body>
+</html>
