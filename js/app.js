@@ -129,7 +129,6 @@ function initTyping() {
   $('#availability-text').textContent = P.site.availability;
   $('#hero-summary').textContent = P.hero.summary;
   $('#hero-name').textContent = P.site.shortName;
-  $('#profile-name').textContent = P.site.name;
   const roles = P.hero.roles;
   let ri = 0, ci = 0, deleting = false;
   const el = $('#typing-text');
@@ -327,7 +326,7 @@ function initServices() {
       sel.value = b.dataset.service;
       sel.dispatchEvent(new Event('change'));
       $('#f-name').focus({ preventScroll: true });
-      toast(`Service "${b.dataset.service}" selected — tell me about your project!`);
+      toast(`Service "${b.dataset.service}" selected — tell us about your project!`);
     }, 600);
   }));
 }
@@ -461,7 +460,7 @@ function initContact() {
 
     setTimeout(() => {
       btn.disabled = false; spinner.hidden = true; label.textContent = 'Send Message';
-      $('#form-status').textContent = '✓ Message sent! I\'ll get back to you within 24 hours.';
+      $('#form-status').textContent = '✓ Message sent! Our team will respond within 24 hours.';
       $('#form-status').className = 'form-status success';
       e.target.reset();
       Object.values(fields).forEach(el => { el.dataset.touched = ''; el.closest('.form-group').classList.remove('valid','invalid'); });
@@ -515,14 +514,14 @@ function initCV() {
 function openResumeModal() {
   const s = P.site, skills = [...new Set(P.skills.items.map(i => i.name))].slice(0, 14);
   openModal(`
-    <h3 id="modal-title">${s.name} — Resume</h3>
+    <h3 id="modal-title">${s.name} — Company Profile</h3>
     <p><strong>${P.hero.roles[0]}</strong> · ${s.location} · ${s.email} · ${s.phone}</p>
-    <h4>Summary</h4><p>${P.hero.summary}</p>
-    <h4>Core Skills</h4><p>${skills.join(' · ')}</p>
-    <h4>Experience</h4>
+    <h4>About Us</h4><p>${P.hero.summary}</p>
+    <h4>Core Technologies</h4><p>${skills.join(' · ')}</p>
+    <h4>Company Milestones</h4>
     <ul>${P.experience.work.map(w => `<li><strong>${w.role}</strong>, ${w.org} (${w.period})</li>`).join('')}</ul>
-    <h4>Education</h4>
-    <ul>${P.experience.education.map(e => `<li><strong>${e.role}</strong>, ${e.org} (${e.period})</li>`).join('')}</ul>
+    <h4>Partnerships & Certifications</h4>
+    <ul>${P.experience.certs.map(c => `<li><strong>${c.role}</strong>, ${c.org} (${c.period})</li>`).join('')}</ul>
     <div class="modal-actions">
       <button class="btn btn-primary btn-sm" id="print-resume">Print / Save as PDF</button>
       <a href="${P.site.social.github}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">${ICONS.github} GitHub</a>
@@ -531,15 +530,14 @@ function openResumeModal() {
 }
 function printResume() {
   const w = window.open('', '_blank');
-  if (!w) { toast('Popup blocked — allow popups to print your resume.'); return; }
-  w.document.write(`<!DOCTYPE html><html><head><title>Resume — ${P.site.name}</title>
-    <style>body{font-family:Georgia,serif;max-width:700px;margin:40px auto;color:#222;line-height:1.6}h1{margin-bottom:0}h2{border-bottom:2px solid #6366f1;padding-bottom:4px;margin-top:28px;font-size:1.1rem}ul{padding-left:20px}li{margin-bottom:4px}.meta{color:#666;font-size:.9rem}</style></head><body>
+  if (!w) { toast('Popup blocked — allow popups to print the company profile.'); return; }
+  w.document.write(`<!DOCTYPE html><html><head><title>Company Profile — ${P.site.name}</title>
+    <style>body{font-family:Georgia,serif;max-width:700px;margin:40px auto;color:#222;line-height:1.6}h1{margin-bottom:0}h2{border-bottom:2px solid #00d4ff;padding-bottom:4px;margin-top:28px;font-size:1.1rem}ul{padding-left:20px}li{margin-bottom:4px}.meta{color:#666;font-size:.9rem}</style></head><body>
     <h1>${P.site.name}</h1><p class="meta">${P.hero.roles[0]} · ${P.site.location} · ${P.site.email} · ${P.site.phone}</p>
-    <h2>Summary</h2><p>${P.hero.summary}</p>
-    <h2>Skills</h2><p>${[...new Set(P.skills.items.map(i=>i.name))].join(', ')}</p>
-    <h2>Experience</h2><ul>${P.experience.work.map(x=>`<li><strong>${x.role}</strong>, ${x.org} — ${x.period}<br>${x.points.join('<br>')}</li>`).join('')}</ul>
-    <h2>Education</h2><ul>${P.experience.education.map(x=>`<li><strong>${x.role}</strong>, ${x.org} — ${x.period}</li>`).join('')}</ul>
-    <h2>Certifications</h2><ul>${P.experience.certs.filter(c=>c.period.length<12).map(x=>`<li>${x.role}, ${x.org} (${x.period})</li>`).join('')}</ul>
+    <h2>About Us</h2><p>${P.hero.summary}</p>
+    <h2>Core Technologies</h2><p>${[...new Set(P.skills.items.map(i=>i.name))].join(', ')}</p>
+    <h2>Company Milestones</h2><ul>${P.experience.work.map(x=>`<li><strong>${x.role}</strong>, ${x.org} — ${x.period}<br>${x.points.join('<br>')}</li>`).join('')}</ul>
+    <h2>Partnerships & Certifications</h2><ul>${P.experience.certs.map(x=>`<li>${x.role}, ${x.org} (${x.period})</li>`).join('')}</ul>
     </body></html>`);
   w.document.close();
   w.focus();

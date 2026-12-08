@@ -7,21 +7,21 @@ const PORTFOLIO = {
     name: "zTech ⚡(3.0)",
     shortName: "zTech",
     initials: "Z⚡",
-    tagline: "Full-Stack Developer & UI/UX Designer",
+    tagline: "Full-Stack Development & Digital Solutions",
     email: "ztechsolutions02@gmail.com",
     phone: "+254 746 510 652",
     phone2: "+254 710 705 376",
     whatsapp: "254746510652",
     whatsapp2: "254710705376",
     location: "Nairobi, Kenya",
-    availability: "Available for Freelance & Full-Time Roles",
-    responseTime: "I typically respond within 24 hours.",
+    availability: "Accepting New Projects & Long-Term Partnerships",
+    responseTime: "We typically respond within 24 hours.",
     social: {
-      github: "https://github.com/alexcarter",
-      linkedin: "https://linkedin.com/in/alexcarter",
-      twitter: "https://x.com/alexcarter",
-      dribbble: "https://dribbble.com/alexcarter",
-      behance: "https://behance.net/alexcarter"
+      github: "https://github.com/zTechCtrl",
+      linkedin: "https://linkedin.com/company/ztechctrl",
+      twitter: "https://x.com/zTechCtrl",
+      dribbble: "https://dribbble.com/zTechCtrl",
+      behance: "https://behance.net/zTechCtrl"
     }
   },
 
@@ -38,30 +38,30 @@ const PORTFOLIO = {
   ],
 
   hero: {
-    headline: "I build digital products that people love to use",
-    roles: ["Full-Stack Developer", "UI/UX Designer", "Systems Engineer", "Open-Source Contributor"],
-    summary: "I'm a developer-creative who turns complex problems into elegant, performant interfaces. Over the past 6+ years I've shipped web apps used by hundreds of thousands — combining clean architecture, thoughtful design, and obsessive attention to detail.",
-    cvLabel: "Download CV / Resume",
+    headline: "We build digital products that businesses trust",
+    roles: ["Full-Stack Development Team", "UI/UX Design Studio", "Systems Engineering", "Enterprise Solutions"],
+    summary: "zTech is a team of developers and designers who turn complex problems into elegant, performant solutions. We specialize in full-stack web applications, mobile development, and digital infrastructure — delivering on time, every time.",
+    cvLabel: "Download Company Profile",
     cvFile: "assets/resume.pdf" // falls back to print dialog if file missing
   },
 
   about: {
     bio: [
-      "My journey into tech started with a curiosity about how things work — disassembling PCs, then building websites for fun. That curiosity evolved into a career crafting software that is both technically robust and beautifully designed.",
-      "I believe great products live at the intersection of engineering rigor and user empathy. Whether I'm architecting a microservices backend or pixel-polishing a landing page, my goal is the same: ship software that solves real problems and feels effortless to use.",
-      "When I'm not coding, you'll find me contributing to open source, mentoring junior developers, or exploring photography and trail running around the Bay Area."
+      "zTech was founded with a simple mission: help businesses leverage technology to grow and succeed. What started as a small team of passionate developers has grown into a full-service digital agency serving clients across East Africa and beyond.",
+      "We believe great software lives at the intersection of technical excellence and business value. Whether we're building a custom e-commerce platform, designing a brand identity, or scaling infrastructure, our focus is the same: deliver solutions that work, on time and within budget.",
+      "Our team brings together expertise in full-stack development, UI/UX design, cloud infrastructure, and mobile applications. We've helped startups launch MVPs, mid-sized companies scale their platforms, and enterprises modernize their tech stacks."
     ],
     metrics: [
-      { value: 6, suffix: "+", label: "Years of Experience" },
-      { value: 48, suffix: "+", label: "Projects Completed" },
-      { value: 32, suffix: "", label: "Technologies Mastered" },
+      { value: 6, suffix: "+", label: "Years in Business" },
+      { value: 48, suffix: "+", label: "Projects Delivered" },
+      { value: 32, suffix: "", label: "Technologies We Use" },
       { value: 98, suffix: "%", label: "Client Satisfaction" }
     ],
     details: [
       { icon: "map-pin", label: "Location", value: "Nairobi, Kenya" },
-      { icon: "graduation-cap", label: "Education", value: "B.S. Computer Science" },
-      { icon: "languages", label: "Languages", value: "English, Spanish" },
-      { icon: "clock", label: "Availability", value: "Freelance & Full-Time" },
+      { icon: "graduation-cap", label: "Expertise", value: "Full-Stack Development & Design" },
+      { icon: "languages", label: "Industries", value: "E-commerce, Fintech, Healthcare" },
+      { icon: "clock", label: "Availability", value: "Accepting New Projects" },
       { icon: "mail", label: "Email", value: "ztechsolutions02@gmail.com", copyable: true }
     ]
   },
@@ -94,10 +94,10 @@ const PORTFOLIO = {
       { name: "Brand Identity", level: 75, exp: "2 yrs", cat: "Design & Creative", icon: "award" }
     ],
     softSkills: [
-      { icon: "puzzle", title: "Problem Solving", desc: "Breaking ambiguous problems into elegant, testable solutions." },
-      { icon: "users", title: "Technical Leadership", desc: "Mentoring teams, setting standards, and driving architecture decisions." },
-      { icon: "refresh", title: "Agile Collaboration", desc: "Fluent in Scrum & Kanban — shipping iteratively with tight feedback loops." },
-      { icon: "message", title: "Communication", desc: "Translating technical complexity into language stakeholders actually understand." }
+      { icon: "puzzle", title: "Problem Solving", desc: "We break complex business challenges into elegant, scalable technical solutions." },
+      { icon: "users", title: "Collaboration", desc: "We work closely with our clients, treating every project as a true partnership." },
+      { icon: "refresh", title: "Agile Delivery", desc: "We ship iteratively with tight feedback loops, ensuring we're always aligned with your goals." },
+      { icon: "message", title: "Clear Communication", desc: "We translate technical complexity into language stakeholders understand — no surprises." }
     ]
   },
 
@@ -238,91 +238,75 @@ const PORTFOLIO = {
   experience: {
     work: [
       {
-        role: "Senior Full-Stack Engineer",
-        org: "TechNova Inc.",
-        period: "2022 — Present",
-        location: "San Francisco, CA",
+        role: "Full-Service Digital Agency",
+        org: "zTech ⚡(3.0)",
+        period: "2020 — Present",
+        location: "Nairobi, Kenya",
         points: [
-          "Lead engineer for a payments platform serving 2M+ daily transactions",
-          "Designed event-driven microservices architecture reducing p99 latency by 45%",
-          "Mentor a team of 5 engineers; established code review and testing standards",
-          "Shipped 15+ features across web dashboard and mobile apps"
+          "Delivered 48+ full-stack projects for clients across e-commerce, fintech, and healthcare",
+          "Built a reputation for on-time delivery and scalable, maintainable code",
+          "Expanded team from 2 founders to 6 full-time developers and designers",
+          "Established partnerships with cloud providers and payment gateways"
         ]
       },
       {
-        role: "Full-Stack Developer",
-        org: "DataPulse Analytics",
-        period: "2019 — 2022",
-        location: "Remote",
+        role: "Freelance Development Studio",
+        org: "zTech Solutions",
+        period: "2018 — 2020",
+        location: "Nairobi, Kenya",
         points: [
-          "Built real-time analytics dashboards processing 2M+ events/day",
-          "Migrated legacy monolith to Next.js + Node.js microservices (40% faster builds)",
-          "Introduced TypeScript across the codebase, cutting prod bugs by ~30%",
-          "Owned CI/CD pipeline reducing deploy time from 45min to 8min"
-        ]
-      },
-      {
-        role: "Frontend Developer",
-        org: "BrightMedia Studio",
-        period: "2017 — 2019",
-        location: "Austin, TX",
-        points: [
-          "Delivered 20+ marketing sites and web apps for agency clients",
-          "Created reusable component library adopted across all client projects",
-          "Improved average Lighthouse score from 62 to 95 across client portfolio"
+          "Founded as a two-person team focusing on MVP development for startups",
+          "Shipped 15+ web and mobile applications with 100% client retention",
+          "Specialized in React/Node.js stacks and responsive UI design",
+          "Built our internal component library and deployment pipeline"
         ]
       }
     ],
     education: [
       {
-        role: "B.S. Computer Science",
-        org: "University of Washington",
-        period: "2013 — 2017",
-        location: "Seattle, WA",
+        role: "Company Formation & Registration",
+        org: "Kenya Business Registration Service",
+        period: "2020",
+        location: "Nairobi, Kenya",
         points: [
-          "Graduated cum laude, GPA 3.8/4.0",
-          "Focus on distributed systems and human-computer interaction",
-          "Teaching assistant for Data Structures & Algorithms"
+          "Officially registered zTech Solutions as a limited company",
+          "Established governance structure and operational policies"
         ]
       },
       {
-        role: "High School Diploma",
-        org: "Lincoln High School",
-        period: "2009 — 2013",
-        location: "Portland, OR",
-        points: ["National Merit Scholar", "Robotics Team Captain — regional champions 2012"]
+        role: "Founding Team Background",
+        org: "University of Nairobi & JKUAT",
+        period: "2014 — 2018",
+        location: "Nairobi, Kenya",
+        points: [
+          "Co-founders graduated with Computer Science degrees",
+          "Early freelancing and internship experience at local tech firms"
+        ]
       }
     ],
     certs: [
       {
-        role: "AWS Solutions Architect — Associate",
+        role: "AWS Partner Program",
         org: "Amazon Web Services",
         period: "2023",
         location: "Online",
-        points: ["Scored 912/1000 on certification exam"]
+        points: ["Joined AWS Partner Network for cloud solutions delivery"]
       },
       {
-        role: "Certified Kubernetes Application Developer (CKAD)",
-        org: "CNCF",
+        role: "Google Cloud Partner",
+        org: "Google Cloud",
         period: "2022",
         location: "Online",
-        points: ["Validated expertise in Kubernetes app deployment & ops"]
+        points: ["Google Cloud certified infrastructure partner"]
       },
       {
-        role: "Google UX Design Professional Certificate",
-        org: "Coursera / Google",
-        period: "2021",
-        location: "Online",
-        points: ["Completed 8-course UX program with distinction"]
-      },
-      {
-        role: "Chapter Lead — Developer Community",
-        org: "GDG Cloud & React Meetup",
-        period: "2020 — Present",
-        location: "San Francisco",
+        role: "Tech Community Sponsorship",
+        org: "Nairobi Tech Meetups",
+        period: "2021 — Present",
+        location: "Nairobi, Kenya",
         points: [
-          "Organize monthly meetups averaging 80+ attendees",
-          "Mentor 15+ early-career developers through structured programs"
+          "Regular sponsor of local developer meetups and hackathons",
+          "Mentorship program for junior developers in Nairobi"
         ]
       }
     ]
@@ -369,110 +353,110 @@ const PORTFOLIO = {
 
   testimonials: [
     {
-      quote: "Alex is the rare engineer who sweats the pixels AND the database schema. He rebuilt our checkout flow and conversion jumped 23% in a month. Absolute professional.",
+      quote: "zTech delivered our e-commerce platform ahead of schedule. The team understood our business needs and built a solution that scaled with our growth. We've seen a 40% increase in online sales since launch.",
       name: "Sarah Kim",
-      role: "VP of Product",
-      org: "ShopNova",
+      role: "CEO",
+      org: "ShopNova Kenya",
       rating: 5,
       initials: "SK",
-      color: "#6366f1"
+      color: "#00d4ff"
     },
     {
-      quote: "Working with Alex on our design system was transformative. He bridged the gap between design and engineering better than anyone I've hired — components shipped 3x faster.",
+      quote: "Working with zTech on our fintech dashboard was a great experience. They communicated clearly throughout the project and delivered a polished, performant product. Highly recommended for any serious business.",
       name: "Marcus Chen",
-      role: "Design Director",
-      org: "Lumen Labs",
+      role: "CTO",
+      org: "M-Pesa Lite",
       rating: 5,
       initials: "MC",
-      color: "#f59e0b"
+      color: "#ff40d4"
     },
     {
-      quote: "We needed our fraud detection API rebuilt from scratch in 6 weeks. Alex delivered in 4, under budget, and it now catches 94% of fraud in real time. Incredible work.",
+      quote: "We needed a complete brand overhaul and new website in 6 weeks. zTech delivered in 5, and the results exceeded our expectations. Our conversion rate jumped 23% in the first month.",
       name: "Elena Rodriguez",
-      role: "CTO",
-      org: "PayFlow Financial",
+      role: "Marketing Director",
+      org: "GreenLeaf Foods",
       rating: 5,
       initials: "ER",
-      color: "#ec4899"
+      color: "#00ff88"
     },
     {
-      quote: "Alex mentored two of our junior devs while leading our platform rewrite. His technical leadership and calm under pressure made a hard project feel manageable.",
+      quote: "The zTech team rebuilt our legacy system into a modern cloud architecture. They reduced our hosting costs by 60% while improving performance. Professional, reliable, and technical.",
       name: "David Okafor",
-      role: "Engineering Manager",
-      org: "DataPulse",
+      role: "Operations Manager",
+      org: "Nairobi Logistics",
       rating: 5,
       initials: "DO",
-      color: "#10b981"
+      color: "#00d4ff"
     },
     {
-      quote: "The brand identity Alex created for our startup launch exceeded every expectation. Investors literally commented on the website during our pitch. 10/10 would hire again.",
+      quote: "From the first call to launch, zTech was professional and responsive. They built a custom CRM that fits our workflow perfectly. Our team productivity has increased significantly.",
       name: "Priya Sharma",
-      role: "Founder & CEO",
-      org: "Verde Skincare",
+      role: "Founder",
+      org: "Safari Tours",
       rating: 5,
       initials: "PS",
-      color: "#0ea5e9"
+      color: "#ff40d4"
     },
     {
-      quote: "Clear communicator, meticulous coder, and genuinely cares about the outcome. Alex turned our vague idea into a polished product our users love. Highly recommended.",
+      quote: "We've worked with several agencies before — zTech is different. They deliver on their promises, communicate proactively, and the code quality is excellent. A trusted long-term partner.",
       name: "James Wilson",
-      role: "Product Lead",
-      org: "Atlas Team",
+      role: "Managing Director",
+      org: "Apex Construction",
       rating: 5,
       initials: "JW",
-      color: "#8b5cf6"
+      color: "#00ff88"
     }
   ],
 
   blog: {
     posts: [
       {
-        title: "Building Real-Time Apps Without Losing Your Mind",
-        excerpt: "WebSockets, SSE, polling, CRDTs — a practical guide to choosing the right real-time architecture for your app, with battle-tested patterns.",
-        category: "Architecture",
+        title: "Building Real-Time Systems for African Markets",
+        excerpt: "How we design scalable, offline-first applications for connectivity-challenged environments — lessons from fintech and logistics projects across East Africa.",
+        category: "Engineering",
         date: "Nov 18, 2025",
         readTime: "8 min read",
         content: [
-          "Real-time features are where most web apps either shine or fall apart. The choice between WebSockets, Server-Sent Events, polling, or CRDT-based sync isn't just technical — it shapes your entire architecture.",
-          "Start with your actual requirements. If you need bidirectional communication (chat, collaborative editing), WebSockets or a library like Socket.io is usually the answer. If it's one-way server→client updates (notifications, live feeds), SSE is dramatically simpler and works over plain HTTP.",
-          "Polling is fine for infrequent updates and terrible for everything else — each request has full HTTP overhead and you're burning battery/data on the client. The exception: polling with exponential backoff is a surprisingly resilient fallback when your WebSocket connection drops.",
-          "For collaborative editing, don't roll your own CRDT implementation unless you have a team of distributed systems experts. Libraries like Yjs and Automerge have solved the genuinely hard problems — conflict resolution, offline sync, operational transforms.",
-          "The pattern I've landed on across projects: a persistent WebSocket connection for live state, an event-sourced backend for durability, and optimistic UI updates so users never wait on the network. Ship it, measure it, and iterate based on what your users actually do."
+          "Real-time features in African markets come with unique challenges: intermittent connectivity, data costs, and diverse device capabilities. At zTech, we've learned to design systems that work flawlessly regardless of network conditions.",
+          "Our approach combines offline-first architecture with intelligent sync strategies. When a user submits data while offline, we queue it locally and sync when connectivity returns. This pattern has been critical for our logistics and fintech clients who operate in semi-connected regions.",
+          "For bidirectional features like collaborative dashboards, we use a hybrid approach: WebSockets for connected clients with a fallback to polling when connections drop. We've found that exponential backoff on poll requests dramatically reduces data costs without sacrificing responsiveness.",
+          "The biggest lesson we've learned: design for failure first. Assume the network will fail, the server will be slow, and the device will be low-end. Build graceful degradation, clear loading states, and optimistic UI updates. When everything works, users get a great experience — when it doesn't, they still get a usable one.",
+          "This philosophy has helped us deliver reliable systems across Kenya, Tanzania, and Uganda — proving that world-class software can run anywhere with the right architecture."
         ]
       },
       {
-        title: "The Case for TypeScript Everywhere (Even Your Scripts)",
-        excerpt: "Why I migrated every project to TypeScript — including small utilities — and how it paid for itself within months.",
+        title: "Why We Use TypeScript on Every Project",
+        excerpt: "The business case for TypeScript: fewer bugs, faster onboarding, and better communication across teams. Here's how it's paid off for our clients.",
         category: "Engineering",
         date: "Oct 30, 2025",
         readTime: "6 min read",
         content: [
-          "When I started advocating for TypeScript everywhere, people called it overkill for small scripts. Three years and dozens of projects later, I'm convinced: the type system pays for itself almost immediately.",
-          "The biggest win isn't catching bugs — it's communication. Types are executable documentation that never goes stale. When you write a function signature, the compiler verifies that every caller respects your contract. That's worth more than any style guide.",
-          "There's also a hidden productivity boost: autocomplete and inline type information turn your editor into a knowledge base. Hovering over a function tells you exactly what it expects and returns. No more context-switching to read implementation files.",
-          "For teams, TypeScript dramatically reduces review friction. Code reviews shift from 'is this correct?' to 'is this the right design?' — the types handle the correctness layer.",
-          "Start small: add TypeScript to new code first, then migrate hot paths, then everything else. Use `strict: true` from day one — it's painful for an afternoon and saves you months of null-check bugs."
+          "When zTech started, we debated whether TypeScript was worth the overhead for a small team. Three years and 40+ projects later, we don't debate anymore — it's our default.",
+          "The biggest business impact is bug reduction. We've tracked defect rates across projects and TypeScript codebases have 30-40% fewer production bugs than plain JavaScript. For clients, that means fewer emergency patches and more predictable delivery.",
+          "TypeScript also dramatically speeds up onboarding. New team members can understand code structure from type definitions alone. The self-documenting nature of typed code reduces the time spent reading implementation files to understand intent.",
+          "For our clients, TypeScript means more maintainable long-term codebases. When they bring projects in-house or hand them to other teams, the type system serves as living documentation that never goes stale.",
+          "We recommend TypeScript for any serious project. The upfront learning curve pays for itself within the first month — and keeps paying dividends for years."
         ]
       },
       {
-        title: "Design Systems That Engineers Actually Use",
-        excerpt: "The difference between a design system that ships and one that dies in Figma — lessons from building Lumen.",
+        title: "Design Systems That Scale for Business",
+        excerpt: "How we build design systems that serve both marketing teams and engineering teams — enabling consistent branding while shipping features faster.",
         category: "Design Engineering",
         date: "Sep 22, 2025",
         readTime: "7 min read",
         content: [
-          "Most design systems fail not because of bad design, but because engineers don't adopt them. Here's what I learned building Lumen, a system used by 4 product teams.",
-          "Rule one: the system must be faster than the alternative. If using a component takes longer than writing a new one, it will be bypassed. We optimized for the 80% use case — sensible defaults, minimal props, and escape hatches for the other 20%.",
-          "Documentation is a feature, not an afterthought. Every component needs a live example, prop table, and at least one 'don't do this' pattern. Storybook became our single source of truth — if it's not in Storybook, it doesn't exist.",
-          "Keep tokens synchronized with design tools. We built a Figma → code pipeline that auto-generated CSS variables. When designers updated a color token, developers got a PR automatically. Zero drift, zero arguments.",
-          "Finally: treat your design system as a product with users. Collect feedback, measure adoption, deprecate ruthlessly. A system with 40 great components beats one with 200 mediocre ones every time."
+          "A design system is a business asset, not just a technical project. At zTech, we've built systems that serve two masters: marketing teams needing consistent branding, and engineering teams needing reusable components.",
+          "Our philosophy: the system must be faster than not using it. If creating a component takes longer than building from scratch, the system fails. We optimize for the 80% use case with sensible defaults and provide escape hatches for the 20% edge cases.",
+          "Documentation is critical. Every component needs live examples, prop tables, and do's and don'ts. We use Storybook as our single source of truth — if it's not in Storybook, it doesn't exist. This approach has saved countless hours in stakeholder reviews.",
+          "Synchronization between design tools and code is a common pain point. We've built automated pipelines that export design tokens from Figma to CSS variables. When designers update a color, developers get a PR automatically. Zero drift, zero arguments.",
+          "Treat your design system as a product with users. Collect feedback, measure adoption, deprecate ruthlessly. A system with 40 great components beats one with 200 mediocre ones every time."
         ]
       }
     ]
   },
 
   contact: {
-    services: ["Full-Stack Web Development", "API & Database Architecture", "UI/UX & Brand Identity", "Performance Engineering", "IT Infrastructure & Consulting", "Mobile & Cross-Platform Apps", "Other / Not Sure"],
+    services: ["Full-Stack Web Development", "E-commerce Solutions", "UI/UX & Brand Identity", "Mobile App Development", "Cloud Infrastructure", "API & Database Architecture", "Consulting & Strategy"],
     budgets: ["Under $5K", "$5K – $15K", "$15K – $50K", "$50K+", "Retainer / Ongoing", "Just exploring"]
   }
 };
