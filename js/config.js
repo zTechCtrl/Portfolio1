@@ -47,9 +47,9 @@ const PORTFOLIO = {
 
   about: {
     bio: [
-      "zTech was founded with a simple mission: help businesses leverage technology to grow and succeed. What started as a small team of passionate developers has grown into a full-service digital agency serving clients across East Africa and beyond.",
-      "We believe great software lives at the intersection of technical excellence and business value. Whether we're building a custom e-commerce platform, designing a brand identity, or scaling infrastructure, our focus is the same: deliver solutions that work, on time and within budget.",
-      "Our team brings together expertise in full-stack development, UI/UX design, cloud infrastructure, and mobile applications. We've helped startups launch MVPs, mid-sized companies scale their platforms, and enterprises modernize their tech stacks."
+      "zTech was founded with a simple mission: help businesses grow through creative design, video production, and technology solutions. What started as a small team of passionate creatives and technicians has grown into a full-service digital agency serving clients across East Africa and beyond.",
+      "We believe great results come from the intersection of creative excellence and technical reliability. Whether we're designing a brand identity, producing a corporate video, building a website, or setting up your IT infrastructure, our focus is the same: deliver solutions that work, on time and within budget.",
+      "Our team brings together expertise in creative media, web development, video production, and IT support. We've helped startups launch their brands, businesses establish online presence, and organizations modernize their technology infrastructure."
     ],
     metrics: [
       { value: 5, suffix: "+", label: "Years in Business" },
