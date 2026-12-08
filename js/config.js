@@ -4,13 +4,16 @@
 const PORTFOLIO = {
 
   site: {
-    name: "Alex Carter",
-    initials: "AC",
+    name: "zTech ⚡(3.0)",
+    shortName: "zTech",
+    initials: "Z⚡",
     tagline: "Full-Stack Developer & UI/UX Designer",
-    email: "alex.carter@example.com",
-    phone: "+1 (555) 234-5678",
-    whatsapp: "+15552345678",
-    location: "San Francisco, CA",
+    email: "ztechsolutions02@gmail.com",
+    phone: "+254 746 510 652",
+    phone2: "+254 710 705 376",
+    whatsapp: "254746510652",
+    whatsapp2: "254710705376",
+    location: "Nairobi, Kenya",
     availability: "Available for Freelance & Full-Time Roles",
     responseTime: "I typically respond within 24 hours.",
     social: {
@@ -55,11 +58,11 @@ const PORTFOLIO = {
       { value: 98, suffix: "%", label: "Client Satisfaction" }
     ],
     details: [
-      { icon: "map-pin", label: "Location", value: "San Francisco, CA" },
+      { icon: "map-pin", label: "Location", value: "Nairobi, Kenya" },
       { icon: "graduation-cap", label: "Education", value: "B.S. Computer Science" },
       { icon: "languages", label: "Languages", value: "English, Spanish" },
       { icon: "clock", label: "Availability", value: "Freelance & Full-Time" },
-      { icon: "mail", label: "Email", value: "alex.carter@example.com", copyable: true }
+      { icon: "mail", label: "Email", value: "ztechsolutions02@gmail.com", copyable: true }
     ]
   },
 

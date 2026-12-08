@@ -128,6 +128,9 @@ function initReveal() {
 function initTyping() {
   $('#availability-text').textContent = P.site.availability;
   $('#hero-summary').textContent = P.hero.summary;
+  $('#hero-name').textContent = P.site.shortName;
+  $('#profile-avatar').textContent = P.site.initials;
+  $('#profile-name').textContent = P.site.name;
   const roles = P.hero.roles;
   let ri = 0, ci = 0, deleting = false;
   const el = $('#typing-text');
@@ -399,8 +402,9 @@ function initContact() {
   // contact cards
   const cards = [
     { icon: 'mail', label: 'Email', value: P.site.email, href: `mailto:${P.site.email}`, copyable: true },
-    { icon: 'phone', label: 'Phone', value: P.site.phone, href: `tel:${P.site.phone.replace(/\s/g,'')}` },
-    { icon: 'whatsapp', label: 'WhatsApp', value: P.site.phone, href: `https://wa.me/${P.site.whatsapp.replace(/\D/g,'')}` },
+    { icon: 'phone', label: 'Phone', value: P.site.phone, href: `tel:${P.site.phone.replace(/[^+\d]/g,'')}` },
+    { icon: 'whatsapp', label: 'WhatsApp', value: P.site.phone, href: `https://wa.me/${P.site.whatsapp}` },
+    { icon: 'whatsapp', label: 'WhatsApp 2', value: P.site.phone2, href: `https://wa.me/${P.site.whatsapp2}` },
     { icon: 'map-pin', label: 'Location', value: P.site.location },
     { icon: 'clock', label: 'Response Time', value: 'Usually within 24 hours' }
   ];

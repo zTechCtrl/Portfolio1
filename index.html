@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alex Carter — Full-Stack Developer & UI/UX Designer</title>
-  <meta name="description" content="Portfolio of Alex Carter — Full-Stack Developer and UI/UX Designer crafting elegant, performant digital products." />
+  <title>zTech ⚡(3.0) — Full-Stack Developer & UI/UX Designer</title>
+  <meta name="description" content="Portfolio of zTech ⚡(3.0) — Full-Stack Developer and UI/UX Designer crafting elegant, performant digital products from Nairobi, Kenya." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⚡</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
 </head>
 <body>
 
@@ -20,8 +20,8 @@
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="#home" class="brand" aria-label="Home">
-        <span class="brand-mark">AC</span>
-        <span class="brand-text">alex<span class="accent">.</span>dev</span>
+        <span class="brand-mark">Z⚡</span>
+        <span class="brand-text">ztech<span class="accent">.</span>dev</span>
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Primary">
@@ -45,7 +45,7 @@
   <div class="drawer-overlay" id="drawer-overlay" hidden></div>
   <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
     <div class="drawer-header">
-      <span class="brand"><span class="brand-mark">AC</span><span class="brand-text">alex<span class="accent">.</span>dev</span></span>
+      <span class="brand"><span class="brand-mark">Z⚡</span><span class="brand-text">ztech<span class="accent">.</span>dev</span></span>
       <button id="drawer-close" class="icon-btn" aria-label="Close menu">✕</button>
     </div>
     <nav class="drawer-links" id="drawer-links" aria-label="Mobile"></nav>
@@ -61,7 +61,7 @@
           <span class="availability-pill">
             <span class="pulse-dot"></span> <span id="availability-text"></span>
           </span>
-          <h1 class="hero-title">Hi, I'm <span class="accent">Alex Carter</span></h1>
+          <h1 class="hero-title">Hi, I'm <span class="accent" id="hero-name"></span></h1>
           <p class="hero-roles"><span id="typing-text"></span><span class="caret"></span></p>
           <p class="hero-summary" id="hero-summary"></p>
           <div class="hero-ctas">
@@ -74,8 +74,8 @@
         <div class="hero-visual reveal">
           <div class="profile-frame">
             <div class="profile-inner">
-              <div class="profile-avatar">AC</div>
-              <div class="profile-name">Alex Carter</div>
+              <div class="profile-avatar" id="profile-avatar"></div>
+              <div class="profile-name" id="profile-name"></div>
               <div class="profile-role">Full-Stack Developer</div>
             </div>
             <div class="frame-glow"></div>
@@ -261,7 +261,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="brand"><span class="brand-mark">AC</span><span class="brand-text">alex<span class="accent">.</span>dev</span></span>
+        <span class="brand"><span class="brand-mark">Z⚡</span><span class="brand-text">ztech<span class="accent">.</span>dev</span></span>
         <p class="footer-tagline" id="footer-tagline"></p>
         <div class="availability-badge"><span class="pulse-dot"></span> <span id="footer-availability"></span></div>
       </div>
@@ -287,7 +287,7 @@
   <!-- Back to top -->
   <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
 
-  <script src="js/config.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/config.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>
