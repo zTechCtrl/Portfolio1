@@ -129,7 +129,6 @@ function initTyping() {
   $('#availability-text').textContent = P.site.availability;
   $('#hero-summary').textContent = P.hero.summary;
   $('#hero-name').textContent = P.site.shortName;
-  $('#profile-avatar').textContent = P.site.initials;
   $('#profile-name').textContent = P.site.name;
   const roles = P.hero.roles;
   let ri = 0, ci = 0, deleting = false;

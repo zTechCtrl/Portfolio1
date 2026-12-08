@@ -246,6 +246,13 @@ html.light .icon-moon { display: none; }
   position: absolute; inset: 0; display: flex; flex-direction: column;
   align-items: center; justify-content: center; gap: 0.75rem;
 }
+.profile-logo {
+  width: 100px; height: 100px; border-radius: 20px;
+  object-fit: contain; background: rgba(255,255,255,0.05);
+  padding: 12px; border: 1px solid var(--glass-border);
+  box-shadow: 0 12px 40px rgba(0,212,255,0.45);
+  animation: float 5s ease-in-out infinite;
+}
 .profile-avatar {
   width: 120px; height: 120px; border-radius: 32px;
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
