@@ -54,7 +54,7 @@ const PORTFOLIO = {
     metrics: [
       { value: 5, suffix: "+", label: "Years in Business" },
       { value: 35, suffix: "+", label: "Projects Delivered" },
-      { value: 20, suffix: "", label: "Technologies We Use" },
+      { value: 21, suffix: "", label: "Technologies We Use" },
       { value: 95, suffix: "%", label: "Client Satisfaction" }
     ],
     details: [
@@ -90,6 +90,7 @@ const PORTFOLIO = {
       { name: "CSS3", level: 92, exp: "5 yrs", cat: "Web Development", icon: "palette" },
       { name: "JavaScript", level: 85, exp: "3 yrs", cat: "Web Development", icon: "code" },
       { name: "PHP", level: 88, exp: "4 yrs", cat: "Web Development", icon: "server" },
+      { name: "Laravel", level: 85, exp: "3 yrs", cat: "Web Development", icon: "server" },
       // Programming
       { name: "Python", level: 85, exp: "3 yrs", cat: "Programming", icon: "cpu" },
       { name: "PHP Programming", level: 88, exp: "4 yrs", cat: "Programming", icon: "code" },
