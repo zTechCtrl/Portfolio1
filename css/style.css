@@ -794,3 +794,6 @@ html.light .icon-moon { display: none; }
 
 /* Nav link underline active for multipage */
 .nav-links a.active { color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+
+/* Typing subtitle — match logo's pink accent */
+#typing-sub { color: var(--accent2); }
