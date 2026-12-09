@@ -216,7 +216,7 @@ const PORTFOLIO = {
   },
 
   projects: {
-    filters: ["All", "Web Development", "E-commerce", "Graphic Design", "Digital Solutions"],
+    filters: ["All", "Web Development", "E-commerce", "Graphic Design", "Video & Media", "Digital Solutions"],
     items: [
       {
         title: "E-Commerce Website",
@@ -280,6 +280,22 @@ const PORTFOLIO = {
           features: ["Responsive, fast-loading pages", "Project showcase layouts", "Contact & socials integration", "Custom domain support"],
           challenges: "Balancing visual flair with sub-second load times — solved with lightweight code and optimized assets.",
           outcome: "Live example: anthony-portweb.netlify.app — a portfolio that doubles as our design calling card."
+        }
+      },
+      {
+        title: "Corporate Event Video Production",
+        desc: "Full video production for corporate events — filming, editing, motion graphics and final delivery for online and on-site use.",
+        category: "Video & Media",
+        img: "assets/proj-video.svg",
+        tech: ["Adobe Premiere Pro", "DaVinci Resolve", "CapCut"],
+        live: "#",
+        color: "#ff40d4",
+        caseStudy: {
+          problem: "Companies hosting conferences, product launches and AGMs needed professional video coverage — highlight reels, speaker sessions and social clips — without hiring an in-house video team.",
+          architecture: "A repeatable production pipeline: pre-event planning & shot lists → multi-camera filming → post-production editing, color grading and sound mixing → platform-specific exports.",
+          features: ["Multi-camera event coverage", "Highlight reels & speaker sessions", "Motion graphics & branded intros", "Social-ready vertical cuts for TikTok/Reels", "Same-day edit options for fast turnaround"],
+          challenges: "Shooting usable footage in challenging venues (poor lighting, ambient noise, unpredictable timing) required experienced on-site direction and redundant capture.",
+          outcome: "Clients receive broadcast-quality event videos plus a library of social clips — one shoot powers weeks of content."
         }
       },
       {
