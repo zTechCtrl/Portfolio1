@@ -803,3 +803,12 @@ html.light .icon-moon { display: none; }
 .project-thumb { position: relative; overflow: hidden; }
 /* Page titles in logo pink */
 .page-title { color: var(--accent-2); }
+
+/* KPLC-style footer columns */
+.footer-col h4 { font-size: 0.95rem; margin-bottom: 1rem; color: var(--text); }
+.footer-col nav { display: flex; flex-direction: column; gap: 0.55rem; }
+.footer-col nav a { color: var(--text-dim); font-size: 0.88rem; }
+.footer-col nav a:hover { color: var(--accent); }
+.footer-inner { grid-template-columns: 1.4fr 1fr 1fr 1.2fr !important; }
+@media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr !important; } }
+@media (max-width: 560px) { .footer-inner { grid-template-columns: 1fr !important; } }

@@ -119,13 +119,20 @@ function renderShell() {
           <p class="footer-tagline">${P.hero.summary.split('.')[0]}.</p>
           <div class="availability-badge"><span class="pulse-dot"></span> ${P.site.availability}</div>
         </div>
-        <nav class="footer-links" aria-label="Footer">
-          ${P.pages.map(p => `<a href="${p.url}">${p.label}</a>`).join('')}
-          <a href="${P.site.portfolioUrl}" target="_blank" rel="noopener">Portfolio ↗</a>
-        </nav>
-        <div class="footer-contact">
-          <p><strong>${P.site.email}</strong><br>${P.site.phone}<br>${P.site.location}</p>
-          <div class="footer-socials">${socialHtml()}</div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <nav aria-label="Footer">${P.pages.map(p => `<a href="${p.url}">${p.label}</a>`).join('')}<a href="${P.site.portfolioUrl}" target="_blank" rel="noopener">Portfolio ↗</a></nav>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <nav aria-label="Services">${P.services.items.slice(0,6).map(sv => `<a href="services.html">${sv.title}</a>`).join('')}</nav>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact">
+            <p>${P.site.email}<br>${P.site.phone}<br>${P.site.phone2}<br>${P.site.location}</p>
+            <div class="footer-socials">${socialHtml()}</div>
+          </div>
         </div>
       </div>
       <div class="footer-bottom">
@@ -554,7 +561,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initDrawer();
   initScrollEffects();
   initModal();
-  ({ home: pageHome, about: pageAbout, skills: pageSkills, services: pageServices,
+  ({ home: pageHome, about: () => { pageAbout(); pageSkills(); }, services: pageServices,
      projects: pageProjects, insights: pageInsights,
      contact: pageContact })[PAGE]?.();
   initReveal();

@@ -31,7 +31,6 @@ const PORTFOLIO = {
     { id: "home",      label: "Home",      url: "index.html" },
     { id: "about",     label: "About",     url: "about.html" },
     { id: "services",  label: "Services",  url: "services.html" },
-    { id: "skills",    label: "Skills",    url: "skills.html" },
     { id: "projects",  label: "Projects",  url: "projects.html" },
     { id: "insights",  label: "Insights",  url: "insights.html" },
     { id: "contact",   label: "Contact",   url: "contact.html" }
