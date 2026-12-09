@@ -76,7 +76,7 @@ function renderShell() {
       <div class="container nav-inner">
         <a href="index.html" class="brand" aria-label="zTech home">
           <img src="assets/logo.png" alt="zTech Logo" class="brand-logo" />
-          <span class="brand-text">ztech<span class="accent">.</span>dev</span>
+          <span class="brand-text">zTech<span class="accent">⚡</span>(3.0)</span>
         </a>
         <nav class="nav-links" aria-label="Primary">${navLinks}</nav>
         <div class="nav-actions">
@@ -97,7 +97,7 @@ function renderShell() {
     drawer.innerHTML = `
       <div class="drawer-header">
         <img src="assets/logo.png" alt="zTech Logo" class="brand-logo" />
-        <span class="brand-text">ztech<span class="accent">.</span>dev</span>
+        <span class="brand-text">zTech<span class="accent">⚡</span>(3.0)</span>
         <button id="drawer-close" class="icon-btn" aria-label="Close menu">✕</button>
       </div>
       <nav class="drawer-links" aria-label="Mobile">${navLinks}</nav>
@@ -115,13 +115,13 @@ function renderShell() {
       <div class="container footer-inner">
         <div class="footer-brand">
           <img src="assets/logo.png" alt="zTech Logo" class="brand-logo" />
-          <span class="brand-text">ztech<span class="accent">.</span>dev</span>
+          <span class="brand-text">zTech<span class="accent">⚡</span>(3.0)</span>
           <p class="footer-tagline">${P.hero.summary.split('.')[0]}.</p>
           <div class="availability-badge"><span class="pulse-dot"></span> ${P.site.availability}</div>
         </div>
         <nav class="footer-links" aria-label="Footer">
           ${P.pages.map(p => `<a href="${p.url}">${p.label}</a>`).join('')}
-          <a href="${P.site.portfolioUrl}" target="_blank" rel="noopener">Founder Portfolio ↗</a>
+          <a href="${P.site.portfolioUrl}" target="_blank" rel="noopener">Portfolio ↗</a>
         </nav>
         <div class="footer-contact">
           <p><strong>${P.site.email}</strong><br>${P.site.phone}<br>${P.site.location}</p>
@@ -129,7 +129,7 @@ function renderShell() {
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© <span id="year"></span> ${P.site.name} — Founded by ${P.site.founder}. All rights reserved.</p>
+        <p>© <span id="year"></span> ${P.site.name}</p>
       </div>`;
     $('#year').textContent = new Date().getFullYear();
   }
@@ -308,20 +308,6 @@ function pageHome() {
 function pageAbout() {
   $('#about-bio') && ($('#about-bio').innerHTML = P.about.bio.map(p => `<p>${p}</p>`).join(''));
 
-  const f = P.about.founder;
-  const fc = $('#founder-card');
-  if (fc) fc.innerHTML = `
-    <div class="founder-card glass reveal">
-      <div class="t-avatar founder-avatar" style="background: linear-gradient(135deg, ${f.color}, ${f.color}77)">${f.initials}</div>
-      <div>
-        <h3>${f.name}</h3>
-        <div class="tl-org">${f.role}</div>
-        <p class="founder-quote">"${f.quote}"</p>
-        <ul class="tl-points">${f.highlights.map(h => `<li>${h}</li>`).join('')}</ul>
-        <a href="${P.site.portfolioUrl}" target="_blank" rel="noopener" class="link-btn">${ICONS.external} View Portfolio</a>
-      </div>
-    </div>`;
-
   const dg = $('#about-details');
   if (dg) dg.innerHTML = P.about.details.map(d => `
     <div class="detail-item">
@@ -470,32 +456,6 @@ function openCaseStudy(idx) {
     </div>`);
 }
 
-let tlTab = 'work';
-function pageExperience() {
-  const tabs = $('#timeline-tabs');
-  if (!tabs) return;
-  tabs.innerHTML = [
-    ['work', 'Work Experience'], ['education', 'Background'], ['certs', 'Credentials & References']
-  ].map(([id, label]) => `<button class="ttab ${id === tlTab ? 'active' : ''}" data-tab="${id}" role="tab" aria-selected="${id === tlTab}">${label}</button>`).join('');
-  $$('#timeline-tabs .ttab').forEach(b => b.addEventListener('click', () => {
-    tlTab = b.dataset.tab;
-    $$('#timeline-tabs .ttab').forEach(x => { x.classList.toggle('active', x === b); x.setAttribute('aria-selected', x === b); });
-    renderTimeline();
-  }));
-  renderTimeline();
-}
-function renderTimeline() {
-  const items = P.experience[tlTab];
-  $('#timeline').innerHTML = items.map(it => `
-    <div class="tl-item"><div class="tl-dot"></div>
-      <div class="tl-card">
-        <div class="tl-head"><span class="tl-role">${it.role}</span><span class="tl-org">@ ${it.org}</span></div>
-        <div class="tl-meta">${it.period} · ${it.location}</div>
-        <ul class="tl-points">${it.points.map(p => `<li>${p}</li>`).join('')}</ul>
-      </div>
-    </div>`).join('');
-}
-
 function pageInsights() {
   const bg = $('#blog-grid');
   if (!bg) return;
@@ -595,7 +555,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollEffects();
   initModal();
   ({ home: pageHome, about: pageAbout, skills: pageSkills, services: pageServices,
-     projects: pageProjects, experience: pageExperience, insights: pageInsights,
+     projects: pageProjects, insights: pageInsights,
      contact: pageContact })[PAGE]?.();
   initReveal();
 });

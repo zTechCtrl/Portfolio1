@@ -6,8 +6,6 @@ const PORTFOLIO = {
   site: {
     name: "zTech ⚡(3.0)",
     shortName: "zTech",
-    founder: "Ochieng Anthony",
-    founderRole: "Founder & Lead Engineer",
     tagline: "Creative Media · Web Engineering · IT Solutions",
     email: "ztechsolutions02@gmail.com",
     personalEmail: "omondianthony02@gmail.com",
@@ -35,7 +33,6 @@ const PORTFOLIO = {
     { id: "services",  label: "Services",  url: "services.html" },
     { id: "skills",    label: "Skills",    url: "skills.html" },
     { id: "projects",  label: "Projects",  url: "projects.html" },
-    { id: "experience",label: "Experience",url: "experience.html" },
     { id: "insights",  label: "Insights",  url: "insights.html" },
     { id: "contact",   label: "Contact",   url: "contact.html" }
   ],
@@ -43,7 +40,7 @@ const PORTFOLIO = {
   hero: {
     headline: "We build digital products that businesses trust",
     roles: ["Creative Design & Branding", "Video Production", "Web Engineering", "IT & Technical Support"],
-    summary: "zTech ⚡(3.0) is a Nairobi-based creative technology company founded by Ochieng Anthony. We combine engineering rigor with visual craft — delivering web applications, brand identities, video content, and IT infrastructure for businesses that demand quality and reliability.",
+    summary: "zTech ⚡(3.0) is a Nairobi-based creative technology company. We combine engineering rigor with visual craft — delivering web applications, brand identities, video content, and IT infrastructure for businesses that demand quality and reliability.",
     ctaPrimary: { label: "Explore Our Services", url: "services.html" },
     ctaSecondary: { label: "View Our Work", url: "projects.html" }
   },
@@ -75,24 +72,12 @@ const PORTFOLIO = {
     eyebrow: "About zTech ⚡(3.0)",
     title: "Where engineering meets creative media",
     bio: [
-      "zTech ⚡(3.0) was founded by Ochieng Anthony in Nairobi, Kenya, on a simple conviction: businesses deserve technology partners who can both engineer reliable systems and craft beautiful, compelling media. Too often these disciplines live in separate agencies — we built zTech to close that gap.",
+      "zTech ⚡(3.0) was founded in Nairobi, Kenya, on a simple conviction: businesses deserve technology partners who can both engineer reliable systems and craft beautiful, compelling media. Too often these disciplines live in separate agencies — we built zTech to close that gap.",
       "On the engineering side, we design and build full-stack web applications and management systems using PHP, Laravel, Python, JavaScript and MySQL — from e-commerce stores to rental management platforms. We care about clean data models, secure authentication, and interfaces that staff actually enjoy using.",
       "On the creative side, our design and video practice covers brand identity, print and digital graphics, magazine layouts, and social-first video content — the material that makes a business look established before a client ever reads a word.",
       "We are also exploring applied machine learning and maintain a growing interest in how AI can accelerate both our engineering and media workflows — while keeping our foundations in dependable, well-tested systems.",
       "Alongside project work, our IT practice keeps client offices running: system installation, structured cabling and networking, printer and telecom equipment setup, preventive maintenance, and inventory of IT & telecom assets."
     ],
-    founder: {
-      name: "Ochieng Anthony",
-      role: "Founder & Lead Engineer",
-      initials: "OA",
-      color: "#00d4ff",
-      quote: "I started zTech because I kept seeing businesses choose between a developer who couldn't design and a designer who couldn't code. Clients shouldn't have to make that trade-off.",
-      highlights: [
-        "Founded zTech ⚡(3.0) in Nairobi, blending software engineering with creative media",
-        "Hands-on experience across the full delivery lifecycle: discovery, design, build, QA, launch, handover",
-        "Portfolio: https://anthony-portweb.netlify.app/"
-      ]
-    },
     metrics: [
       { value: 5, suffix: "+", label: "Years in Business" },
       { value: 35, suffix: "+", label: "Projects Delivered" },
@@ -105,7 +90,7 @@ const PORTFOLIO = {
       { icon: "languages", label: "Sectors Served", value: "Retail · Events · Corporate · SMEs" },
       { icon: "clock", label: "Availability", value: "Accepting New Projects" },
       { icon: "mail", label: "Email", value: "ztechsolutions02@gmail.com", copyable: true },
-      { icon: "globe", label: "Founder Portfolio", value: "anthony-portweb.netlify.app", href: "https://anthony-portweb.netlify.app/" }
+      { icon: "globe", label: "Portfolio", value: "anthony-portweb.netlify.app", href: "https://anthony-portweb.netlify.app/" }
     ],
     values: [
       { icon: "puzzle", title: "Problem Solving", desc: "We break complex business challenges into elegant, testable solutions." },
@@ -267,7 +252,7 @@ const PORTFOLIO = {
       },
       {
         title: "Portfolio Websites",
-        desc: "Personal web showcases highlighting UX and visual craft — including our founder's own portfolio.",
+        desc: "Personal web showcases highlighting UX and visual craft — including a live portfolio built by our team.",
         category: "Web Portfolios",
         tech: ["HTML/CSS", "JavaScript", "Netlify"],
         live: "https://anthony-portweb.netlify.app/",
@@ -277,72 +262,8 @@ const PORTFOLIO = {
           architecture: "Handcrafted static sites with semantic HTML, modern CSS and subtle JS interactions, deployed on Netlify for free global hosting.",
           features: ["Responsive, fast-loading pages", "Project showcase layouts", "Contact & socials integration", "Custom domain support"],
           challenges: "Balancing visual flair with sub-second load times — solved with lightweight code and optimized assets.",
-          outcome: "Live example: anthony-portweb.netlify.app — a founder portfolio that doubles as our design calling card."
+          outcome: "Live example: anthony-portweb.netlify.app — a portfolio that doubles as our design calling card."
         }
-      }
-    ]
-  },
-
-  experience: {
-    work: [
-      {
-        role: "Founder & Lead Engineer",
-        org: "zTech ⚡(3.0)",
-        period: "2020 — Present",
-        location: "Nairobi, Kenya",
-        points: [
-          "Built and lead a creative-technology practice spanning web engineering, design and IT services",
-          "Delivered 35+ client projects across retail, events, corporate and SME sectors",
-          "Own the full delivery lifecycle: discovery, scoping, design, build, QA, launch & support",
-          "Established long-term maintenance relationships with recurring IT & content clients"
-        ]
-      },
-      {
-        role: "IT & Technical Support Specialist",
-        org: "Independent Practice",
-        period: "2018 — 2020",
-        location: "Nairobi, Kenya",
-        points: [
-          "Provided system installation, networking and printer/telecom setup for offices and schools",
-          "Built a client base that later became zTech's first engineering and design customers",
-          "Developed the hands-on infrastructure expertise that now anchors our IT practice"
-        ]
-      }
-    ],
-    education: [
-      {
-        role: "Founder Background",
-        org: "Self-Directed Engineering & Design Practice",
-        period: "2016 — Present",
-        location: "Nairobi, Kenya",
-        points: [
-          "Formal foundation in computer science supplemented by continuous self-study",
-          "Hands-on delivery across PHP/Laravel, JavaScript, Python and the Adobe creative suite",
-          "Active interest in applied machine learning and AI-assisted development workflows"
-        ]
-      }
-    ],
-    certs: [
-      {
-        role: "Founder Portfolio",
-        org: "Personal Showcase",
-        period: "Live",
-        location: "Online",
-        points: ["https://anthony-portweb.netlify.app/ — a curated selection of engineering and design work"]
-      },
-      {
-        role: "Client References",
-        org: "zTech ⚡(3.0) Clients",
-        period: "Ongoing",
-        location: "Nairobi & Remote",
-        points: ["Repeat engagements and referrals across retail, events and corporate sectors"]
-      },
-      {
-        role: "Community & Mentorship",
-        org: "Nairobi Tech Community",
-        period: "Ongoing",
-        location: "Nairobi, Kenya",
-        points: ["Shares knowledge with early-career developers and designers in Nairobi's tech scene"]
       }
     ]
   },
@@ -424,12 +345,12 @@ const PORTFOLIO = {
     budgets: ["Under KES 20,000", "KES 20,000 – 75,000", "KES 75,000 – 250,000", "KES 250,000+", "Retainer / Ongoing", "Just exploring"],
     channels: [
       { icon: "mail", label: "Company Email", value: "ztechsolutions02@gmail.com", href: "mailto:ztechsolutions02@gmail.com", copyable: true },
-      { icon: "mail", label: "Founder Email", value: "omondianthony02@gmail.com", href: "mailto:omondianthony02@gmail.com", copyable: true },
+      { icon: "mail", label: "Direct Email", value: "omondianthony02@gmail.com", href: "mailto:omondianthony02@gmail.com", copyable: true },
       { icon: "phone", label: "Phone", value: "+254 746 510 652", href: "tel:+254746510652" },
       { icon: "whatsapp", label: "WhatsApp", value: "+254 710 705 376", href: "https://wa.me/254710705376" },
       { icon: "map-pin", label: "Location", value: "Nairobi, Kenya" },
       { icon: "clock", label: "Business Hours", value: "Mon–Fri 8:00–17:00 EAT" },
-      { icon: "globe", label: "Founder Portfolio", value: "anthony-portweb.netlify.app", href: "https://anthony-portweb.netlify.app/" }
+      { icon: "globe", label: "Portfolio", value: "anthony-portweb.netlify.app", href: "https://anthony-portweb.netlify.app/" }
     ]
   }
 };
