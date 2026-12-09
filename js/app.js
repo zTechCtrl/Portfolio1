@@ -236,7 +236,7 @@ function initTyping(el, words) {
   let ri = 0, ci = 0, del = false;
   const tick = () => {
     const w = words[ri];
-    el.textContent = w.slice(0, ci);
+    el.textContent = w.slice(0, ci) + (ci === w.length && !del ? '...' : '');
     let d = del ? 45 : 85;
     if (!del && ci === w.length) { d = 1600; del = true; }
     else if (del && ci === 0) { del = false; ri = (ri + 1) % words.length; d = 400; }
@@ -270,8 +270,8 @@ function pageHome() {
     fg.innerHTML = P.projects.items.slice(0, 3).map(p => `
       <article class="project-card reveal">
         <div class="project-thumb" style="background: linear-gradient(135deg, ${p.color}cc, ${p.color}55)">
+          ${p.img ? `<img src="${p.img}" alt="${p.title}" loading="lazy">` : `<span class="project-cat-badge">${p.category}</span>${p.title.split(' ').map(w => w[0]).join('').slice(0, 2)}`}
           <span class="project-cat-badge">${p.category}</span>
-          ${p.title.split(' ').map(w => w[0]).join('').slice(0, 2)}
         </div>
         <div class="project-body">
           <h3>${p.title}</h3><p>${p.desc}</p>
@@ -422,8 +422,8 @@ function renderProjects() {
     return `
     <article class="project-card reveal visible">
       <div class="project-thumb" style="background: linear-gradient(135deg, ${p.color}cc, ${p.color}55)">
+        ${p.img ? `<img src="${p.img}" alt="${p.title}" loading="lazy">` : `<span class="project-cat-badge">${p.category}</span>${p.title.split(' ').map(w => w[0]).join('').slice(0, 2)}`}
         <span class="project-cat-badge">${p.category}</span>
-        ${p.title.split(' ').map(w => w[0]).join('').slice(0, 2)}
       </div>
       <div class="project-body">
         <h3>${p.title}</h3><p>${p.desc}</p>
