@@ -278,7 +278,7 @@ function pageHome() {
       <article class="project-card reveal">
         <div class="project-thumb" style="background: linear-gradient(135deg, ${p.color}cc, ${p.color}55)">
           ${p.img ? `<img src="${p.img}" alt="${p.title}" loading="lazy">` : `<span class="project-cat-badge">${p.category}</span>${p.title.split(' ').map(w => w[0]).join('').slice(0, 2)}`}
-          <span class="project-cat-badge">${p.category}</span>
+          <span class="project-cat-badge">${p.category}</span>${p.demo?'<span class="demo-badge">Demo</span>' : ''}
         </div>
         <div class="project-body">
           <h3>${p.title}</h3><p>${p.desc}</p>
@@ -395,8 +395,10 @@ function pageServices() {
       <div class="service-icon">${ICONS[s.icon] || ICONS.code}</div>
       <h3>${s.title}</h3>
       <p class="service-desc">${s.desc}</p>
+      <div class="service-problem"><strong>The problem:</strong> ${s.problem}</div>
+      <ul class="service-benefits">${s.benefits.map(b => `<li>${b}</li>`).join('')}</ul>
       <div class="service-audience"><strong>Best for:</strong> ${s.audience}</div>
-      <ul class="service-deliverables">${s.scope.map(d => `<li>${d}</li>`).join('')}</ul>
+      <details class="service-scope"><summary>Scope & deliverables</summary><ul class="service-deliverables">${s.scope.map(d => `<li>${d}</li>`).join('')}</ul></details>
       <a href="contact.html?service=${encodeURIComponent(s.title)}" class="service-link">${s.cta} →</a>
     </div>`).join('');
 }
@@ -430,7 +432,7 @@ function renderProjects() {
     <article class="project-card reveal visible">
       <div class="project-thumb" style="background: linear-gradient(135deg, ${p.color}cc, ${p.color}55)">
         ${p.img ? `<img src="${p.img}" alt="${p.title}" loading="lazy">` : `<span class="project-cat-badge">${p.category}</span>${p.title.split(' ').map(w => w[0]).join('').slice(0, 2)}`}
-        <span class="project-cat-badge">${p.category}</span>
+        <span class="project-cat-badge">${p.category}</span>${p.demo?'<span class="demo-badge">Demo</span>' : ''}
       </div>
       <div class="project-body">
         <h3>${p.title}</h3><p>${p.desc}</p>
@@ -464,27 +466,47 @@ function openCaseStudy(idx) {
 }
 
 function pageInsights() {
+  const posts = (typeof INSIGHTS !== 'undefined' ? INSIGHTS : P.insights).posts;
   const bg = $('#blog-grid');
   if (!bg) return;
-  bg.innerHTML = P.insights.posts.map((p, i) => `
-    <article class="blog-card reveal" data-post="${i}" tabindex="0" role="button" aria-label="Read article: ${p.title}">
-      <div class="blog-meta"><span class="blog-cat">${p.category}</span><span>${p.date}</span><span>·</span><span>${p.readTime}</span></div>
-      <h3>${p.title}</h3><p>${p.excerpt}</p>
-      <span class="blog-read">Read Article →</span>
-    </article>`).join('');
-  $$('#blog-grid .blog-card').forEach(c => {
-    const open = () => {
-      const p = P.insights.posts[+c.dataset.post];
-      openModal(`
-        <div class="article-head">
-          <div class="blog-meta"><span class="blog-cat">${p.category}</span><span>${p.date}</span><span>·</span><span>${p.readTime}</span></div>
-          <h3 id="modal-title">${p.title}</h3>
+  const idx = parseInt(new URLSearchParams(location.search).get('post') || '-1', 10);
+
+  if (idx >= 0 && posts[idx]) {
+    const p = posts[idx];
+    const related = posts.map((x, i) => ({x, i})).filter(o => o.i !== idx).slice(0, 3);
+    const shareUrl = encodeURIComponent(location.href);
+    bg.innerHTML = `
+      <article class="article-full reveal visible">
+        <a href="insights.html" class="link-btn" style="margin-bottom:1.5rem">← All articles</a>
+        <div class="blog-meta"><span class="blog-cat">${p.category}</span>${(p.tags||[]).map(t=>`<span class="blog-tag">${t}</span>`).join('')}<span>${p.date}</span><span>·</span><span>${p.readTime}</span></div>
+        <h1 class="article-title">${p.title}</h1>
+        <p class="article-intro">${p.intro}</p>
+        ${p.sections.map(s => `<h2>${s.h}</h2>${s.p.map(par => `<p>${par}</p>`).join('')}`).join('')}
+        <div class="share-row">
+          <span>Share:</span>
+          <a class="share-btn" href="https://twitter.com/intent/tweet?url=${shareUrl}&text=${encodeURIComponent(p.title)}" target="_blank" rel="noopener">X / Twitter</a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener">Facebook</a>
+          <a class="share-btn" href="https://wa.me/?text=${encodeURIComponent(p.title + ' ' + location.href)}" target="_blank" rel="noopener">WhatsApp</a>
+          <button class="share-btn" id="copy-link">Copy Link</button>
         </div>
-        <div class="article-body">${p.content.map(par => `<p>${par}</p>`).join('')}</div>`);
-    };
-    c.addEventListener('click', open);
-    c.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
-  });
+        <h3 style="margin-top:2.5rem">Related articles</h3>
+        <div class="related-grid">${related.map(o => `
+          <a href="insights.html?post=${o.i}" class="blog-card">
+            <div class="blog-meta"><span class="blog-cat">${o.x.category}</span><span>${o.x.readTime}</span></div>
+            <h4>${o.x.title}</h4><p>${o.x.excerpt}</p>
+          </a>`).join('')}</div>
+        <div style="margin-top:2rem"><a href="contact.html" class="btn btn-primary btn-sm">Discuss this topic with us →</a></div>
+      </article>`;
+    $('#copy-link')?.addEventListener('click', () => copyText(location.href, 'Link copied!'));
+  } else {
+    bg.innerHTML = posts.map((p, i) => `
+      <a href="insights.html?post=${i}" class="blog-card reveal">
+        <div class="blog-meta"><span class="blog-cat">${p.category}</span><span>${p.date}</span><span>·</span><span>${p.readTime}</span></div>
+        ${p.tags ? `<div class="blog-tags">${p.tags.map(t=>`<span class="blog-tag">${t}</span>`).join('')}</div>` : ''}
+        <h3>${p.title}</h3><p>${p.excerpt}</p>
+        <span class="blog-read">Read Article →</span>
+      </a>`).join('');
+  }
 }
 
 /* ---------- Contact page ---------- */

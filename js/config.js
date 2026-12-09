@@ -150,64 +150,78 @@ const PORTFOLIO = {
 
   services: {
     process: [
-      { step: "01", title: "Discovery & Scope", desc: "We learn your goals, audience and constraints, then agree a clear scope, timeline and budget." },
-      { step: "02", title: "Design & Architecture", desc: "Wireframes, system design or creative direction — the blueprint before we build." },
-      { step: "03", title: "Build & QA", desc: "We develop, test and refine with you at each milestone until it meets the brief." },
-      { step: "04", title: "Launch & Handover", desc: "Deployment, documentation and knowledge transfer — plus ongoing support options." }
+      { step: "01", title: "Consultation", desc: "We listen. You describe your goals, audience and constraints; we ask the questions that matter." },
+      { step: "02", title: "Planning & Proposal", desc: "You receive a clear scope of work, timeline, deliverables and a fixed quote — in writing." },
+      { step: "03", title: "Design & Architecture", desc: "Wireframes, system design or creative direction — the blueprint we both agree on before building." },
+      { step: "04", title: "Development & QA", desc: "We build in milestones, test rigorously, and show you progress at every stage." },
+      { step: "05", title: "Delivery & Launch", desc: "Deployment, documentation and handover — your systems, your accounts, your data." },
+      { step: "06", title: "Ongoing Support", desc: "Optional retainer for updates, maintenance, content and improvements after launch." }
     ],
     items: [
       {
-        icon: "code", title: "Web Applications & Management Systems",
-        desc: "Custom full-stack systems for operations, sales and administration — from e-commerce stores to rental and inventory management.",
-        scope: ["Requirements analysis & system design", "Laravel/PHP/MySQL/JavaScript development", "Admin dashboards & reporting", "Hosting, deployment & handover docs"],
+        icon: "code", title: "Web Development",
+        desc: "Business websites, portfolio sites, e-commerce platforms, web applications and custom management systems — built to be fast, secure and easy to run.",
+        problem: "Most SMEs lose customers to slow, outdated or missing websites — and managing sales through WhatsApp and notebooks doesn't scale.",
+        benefits: ["A credible 24/7 storefront for your business", "Automated order, booking or record management", "Mobile-first design that works on any device", "You own the code, the data and the domain"],
+        scope: ["Requirements analysis & system design", "Laravel/PHP/Python/JavaScript/MySQL development", "Admin dashboards, reports & user roles", "Hosting setup, deployment & handover documentation"],
         audience: "SMEs, retailers, property managers, service businesses",
-        cta: "Request Quote"
+        cta: "Discuss This Service"
       },
       {
-        icon: "palette", title: "Brand Identity, Print & Digital Design",
-        desc: "Complete visual identities and marketing collateral — logos, posters, flyers, covers, magazine layouts and social graphics.",
-        scope: ["Logo & brand guidelines", "Print-ready posters, flyers & covers", "Magazine & publication layouts", "Social media design systems"],
-        audience: "Startups, event organizers, publishers, corporate teams",
-        cta: "Request Quote"
+        icon: "pen-tool", title: "UI/UX Design",
+        desc: "Interfaces people actually enjoy using — wireframing, prototyping and experience optimization for web apps and digital products.",
+        problem: "Beautiful software that users can't figure out is wasted budget. Poor UX drives support calls, abandoned carts and frustrated staff.",
+        benefits: ["Fewer user errors and support tickets", "Higher conversion on forms, checkouts and signups", "Faster staff onboarding for internal tools", "Designs validated before expensive development begins"],
+        scope: ["User research & journey mapping", "Wireframes & interactive prototypes", "Design systems & component libraries", "Usability review of existing products"],
+        audience: "Startups, product teams, businesses modernizing internal tools",
+        cta: "Discuss This Service"
       },
       {
-        icon: "zap", title: "Video Production & Content Management",
-        desc: "End-to-end video for events, products and brands — plus ongoing social media content management.",
-        scope: ["Event & corporate videography", "Editing, motion graphics & color grading", "Short-form social video series", "Content calendars & channel management"],
-        audience: "Events companies, corporates, brands, creators",
-        cta: "Request Quote"
+        icon: "palette", title: "Graphic Design & Branding",
+        desc: "Complete visual identities and marketing collateral — logos, brand guidelines, posters, banners, business cards and print materials.",
+        problem: "Inconsistent or amateur visuals quietly erode trust. Clients judge credibility in the first three seconds.",
+        benefits: ["A recognizable brand across every touchpoint", "Print-ready files that actually print correctly", "Reusable templates that save design costs later", "Professional presence at events, online and in print"],
+        scope: ["Logo design & brand guidelines", "Posters, flyers, banners & covers", "Business cards & stationery", "Magazine & publication layouts"],
+        audience: "Startups, event organizers, corporates, publishers",
+        cta: "Discuss This Service"
       },
       {
-        icon: "shield", title: "IT Support, Setup & Maintenance",
-        desc: "Reliable technical operations for offices and teams — installation, networking, printers, telecom and preventive care.",
-        scope: ["Workstation & server setup", "Networking & structured cabling", "Printer/telecom installation", "Preventive maintenance contracts"],
-        audience: "Offices, schools, NGOs, growing SMEs",
-        cta: "Request Quote"
+        icon: "share", title: "Digital Marketing & Social Media",
+        desc: "Social media management, content creation and digital brand promotion that keeps your business visible and engaged with customers.",
+        problem: "Posting occasionally isn't a strategy. Inconsistent presence means competitors own the conversation around your brand.",
+        benefits: ["Consistent, on-brand posting without your time", "Content designed for each platform's format", "Monthly reporting on what actually works", "More inbound inquiries from organic reach"],
+        scope: ["Content strategy & monthly calendar", "Graphic & short-video asset production", "Posting, scheduling & community replies", "Monthly analytics & recommendations"],
+        audience: "Retailers, restaurants, venues, professionals, NGOs",
+        cta: "Discuss This Service"
       },
       {
-        icon: "monitor", title: "Portfolio & Business Websites",
-        desc: "Fast, credible websites that present your work and services professionally — engineered to be found.",
-        scope: ["Responsive business websites", "Portfolio/showcase sites", "CMS integration & SEO basics", "Domain, hosting & handover"],
-        audience: "Professionals, freelancers, small businesses",
-        cta: "Request Quote"
+        icon: "zap", title: "Video Production & Editing",
+        desc: "Promotional videos, event coverage and multimedia content — from scripting and filming to broadcast-quality editing.",
+        problem: "Static posts get scrolled past. Video is what stops thumbs — but most businesses can't produce it in-house.",
+        benefits: ["Professional videos that elevate your brand", "Event coverage you'll actually want to rewatch", "Short-form clips built for TikTok, Reels and Shorts", "One shoot repurposed into a month of content"],
+        scope: ["Scripting, storyboarding & shot lists", "On-location filming & direction", "Editing, motion graphics & color grading", "Platform-optimized exports & captions"],
+        audience: "Events companies, corporates, brands, churches, creators",
+        cta: "Discuss This Service"
       },
       {
-        icon: "share", title: "Social Media & Digital Publishing",
-        desc: "Consistent, on-brand content across platforms — design, captions, scheduling and performance review.",
-        scope: ["Content strategy & calendar", "Graphic & video asset production", "Posting & community engagement", "Monthly analytics reporting"],
-        audience: "Brands, venues, professionals, NGOs",
-        cta: "Request Quote"
+        icon: "sparkles", title: "AI & Intelligent Solutions",
+        desc: "Machine learning applications, workflow automation and intelligent systems that remove repetitive work and unlock new capabilities.",
+        problem: "Teams spend hours on repetitive tasks — data entry, report generation, document sorting — that software could handle perfectly.",
+        benefits: ["Hours of manual work automated weekly", "Faster, more consistent decisions", "Competitive features competitors can't copy quickly", "Scalable systems that grow with your data"],
+        scope: ["Process audit & automation opportunities", "Custom ML models & integrations", "Document/data processing pipelines", "Intelligent chatbots & recommendation systems"],
+        audience: "Data-heavy businesses, growing SMEs, enterprises exploring AI",
+        cta: "Discuss This Service"
       }
     ]
   },
 
   projects: {
-    filters: ["All", "Web Systems", "Creative & Design", "Web Portfolios"],
+    filters: ["All", "Web Development", "E-commerce", "Graphic Design", "Digital Solutions"],
     items: [
       {
         title: "E-Commerce Website",
         desc: "A responsive online store with customizable product catalogs and structured product presentation for retail clients.",
-        category: "Web Systems",
+        category: "E-commerce",
         img: "assets/proj-ecommerce.svg",
         tech: ["Laravel", "MySQL", "JavaScript", "HTML/CSS"],
         live: "#",
@@ -223,7 +237,7 @@ const PORTFOLIO = {
       {
         title: "Rental Management System",
         desc: "A full-stack system for managing rental clients, units and payments with a clean, straightforward interface.",
-        category: "Web Systems",
+        category: "Web Development",
         img: "assets/proj-rental.svg",
         tech: ["PHP", "MySQL", "HTML/CSS", "JavaScript"],
         live: "#",
@@ -239,7 +253,7 @@ const PORTFOLIO = {
       {
         title: "Creative Design Portfolio",
         desc: "Event posters, flyers, magazine covers and brand-aligned social visuals for clients across Nairobi.",
-        category: "Creative & Design",
+        category: "Graphic Design",
         img: "assets/proj-design.svg",
         tech: ["Adobe Photoshop", "Illustrator", "InDesign", "Canva"],
         live: "#",
@@ -255,7 +269,7 @@ const PORTFOLIO = {
       {
         title: "Portfolio Websites",
         desc: "Personal web showcases highlighting UX and visual craft — including a live portfolio built by our team.",
-        category: "Web Portfolios",
+        category: "Digital Solutions",
         img: "assets/proj-portfolio.svg",
         tech: ["HTML/CSS", "JavaScript", "Netlify"],
         live: "https://anthony-portweb.netlify.app/",
@@ -266,6 +280,40 @@ const PORTFOLIO = {
           features: ["Responsive, fast-loading pages", "Project showcase layouts", "Contact & socials integration", "Custom domain support"],
           challenges: "Balancing visual flair with sub-second load times — solved with lightweight code and optimized assets.",
           outcome: "Live example: anthony-portweb.netlify.app — a portfolio that doubles as our design calling card."
+        }
+      },
+      {
+        title: "Demo: Restaurant Booking System",
+        desc: "[Demo project] A table-booking web app concept — reservation calendar, menu showcase and customer management dashboard.",
+        category: "Web Development",
+        img: "assets/proj-rental.svg",
+        tech: ["Laravel", "MySQL", "JavaScript"],
+        live: "#",
+        color: "#00d4ff",
+        demo: true,
+        caseStudy: {
+          problem: "Demo project — illustrates how a restaurant could take bookings online instead of by phone, cutting no-shows and staff workload.",
+          architecture: "Laravel backend with reservation slots, a public booking page and an admin dashboard for table management.",
+          features: ["Online table booking with time slots", "Admin calendar & reservation management", "Automatic confirmation messages"],
+          challenges: "Demo — slot-conflict logic and reminder notifications are the interesting engineering problems.",
+          outcome: "Demo project — shown to demonstrate capability; contact us to discuss a real build."
+        }
+      },
+      {
+        title: "Demo: AI Document Sorter",
+        desc: "[Demo project] Concept for an intelligent document-processing tool that auto-categorizes invoices and receipts using machine learning.",
+        category: "Digital Solutions",
+        img: "assets/proj-ecommerce.svg",
+        tech: ["Python", "ML", "Automation"],
+        live: "#",
+        color: "#ff40d4",
+        demo: true,
+        caseStudy: {
+          problem: "Demo project — many offices manually sort invoices, receipts and contracts; an ML classifier could automate the triage.",
+          architecture: "Python pipeline: document ingestion → text extraction → trained classifier → filing/notification.",
+          features: ["Automatic document classification", "Bulk folder processing", "Confidence scoring & human review queue"],
+          challenges: "Demo — real accuracy depends on document variety; an active learning loop keeps improving over time.",
+          outcome: "Demo project — contact us to scope an AI automation engagement."
         }
       }
     ]
