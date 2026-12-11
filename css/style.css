@@ -87,7 +87,7 @@ img { max-width: 100%; display: block; }
 [hidden] { display: none !important; }
 
 .container { width: min(1180px, 92%); margin: 0 auto; }
-.section { padding: clamp(4rem, 8vw, 7rem) 0; position: relative; }
+.section { padding: clamp(2.25rem, 5vw, 4rem) 0; position: relative; }
 .accent { color: var(--accent); }
 
 /* ---------- Scroll progress ---------- */
@@ -289,7 +289,7 @@ html.light .icon-moon { display: none; }
 @keyframes bounce { 0%,100% { transform: translate(-50%,0); } 50% { transform: translate(-50%,8px); } }
 
 /* ---------- Section heads ---------- */
-.section-head { text-align: center; max-width: 640px; margin: 0 auto 3rem; }
+.section-head { text-align: center; max-width: 640px; margin: 0 auto 2rem; }
 .section-tag {
   display: inline-block; font-family: var(--font-mono); font-size: 0.8rem;
   color: var(--accent); background: var(--accent-soft);
@@ -730,7 +730,7 @@ html.light .icon-moon { display: none; }
 /* ============================================================
    MULTI-PAGE additions
    ============================================================ */
-.page-hero { padding: calc(var(--nav-h) + clamp(2.5rem, 6vw, 4.5rem)) 0 clamp(2rem, 5vw, 3.5rem); }
+.page-hero { padding: calc(var(--nav-h) + clamp(1.75rem, 4vw, 3rem)) 0 clamp(1.5rem, 3vw, 2.25rem); }
 .page-title { font-size: clamp(2rem, 4.5vw, 3rem); margin-top: 0.75rem; }
 .page-hero .section-sub { margin-top: 0.75rem; max-width: 46rem; }
 
@@ -746,7 +746,7 @@ html.light .icon-moon { display: none; }
 .pillar-card p { font-size: 0.9rem; color: var(--text-dim); margin-bottom: 1rem; }
 
 /* CTA band */
-.cta-band { text-align: center; padding: clamp(2.5rem, 6vw, 4rem); border-radius: 20px; }
+.cta-band { text-align: center; padding: clamp(1.75rem, 4vw, 3rem); border-radius: 20px; }
 .cta-band h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 0.6rem; }
 .cta-band p { color: var(--text-dim); margin-bottom: 1.6rem; }
 
